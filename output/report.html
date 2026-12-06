@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>karya — Harbor v0.25.x Task Factory Report</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --border: #e2ddd3;
+      --accent: #0f766e;
+      --pass: #15803d;
+      --fail: #b91c1c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 { margin: 0; font-size: 1.75rem; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+    }
+    .card .label { font-size: 0.78rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.04em; }
+    .card .value { font-size: 1.4rem; font-weight: 700; margin-top: 0.25rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    th { background: #efece4; font-weight: 600; }
+    td.num { font-family: ui-monospace, Consolas, monospace; font-weight: 600; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .badge.pass { background: #dcfce7; color: var(--pass); }
+    .badge.fail { background: #fee2e2; color: var(--fail); }
+    code { font-family: ui-monospace, Consolas, monospace; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>karya — Harbor v0.25.x Coding Task Factory</h1>
+        <div class="meta">Target: <code>pallets/click</code> @ <code>934813e4d421</code></div>
+      </div>
+      <div class="meta">Team Vimarsha · Innodata AI Hackathon 2026</div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <div class="label">Verified Tasks</div>
+        <div class="value">5 / 5</div>
+      </div>
+      <div class="card">
+        <div class="label">AST Modules Analyzed</div>
+        <div class="value">16 (10,205 LOC)</div>
+      </div>
+      <div class="card">
+        <div class="label">Extracted Classes</div>
+        <div class="value">66</div>
+      </div>
+      <div class="card">
+        <div class="label">Harbor Contract</div>
+        <div class="value">v0.25.x</div>
+      </div>
+    </section>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Task ID</th>
+          <th>Feature Title</th>
+          <th>Subsystem</th>
+          <th>nop</th>
+          <th>oracle</th>
+          <th>mutant</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+            <tr>
+              <td><code>click-env-prefix-cascade</code></td>
+              <td>Cascading Environment Variable Prefixes &amp; Custom Separator</td>
+              <td>Context &amp; Option Envvar Resolution</td>
+              <td class="num">0.00</td>
+              <td class="num">1.00</td>
+              <td class="num">0.60</td>
+              <td><span class="badge pass">VERIFIED</span></td>
+            </tr>
+            
+            <tr>
+              <td><code>click-group-command-aliases</code></td>
+              <td>First-Class Command Aliases on Group &amp; Command</td>
+              <td>Group Command Routing &amp; Help</td>
+              <td class="num">0.00</td>
+              <td class="num">1.00</td>
+              <td class="num">0.75</td>
+              <td><span class="badge pass">VERIFIED</span></td>
+            </tr>
+            
+            <tr>
+              <td><code>click-option-mutually-exclusive</code></td>
+              <td>Declarative Mutually Exclusive Options</td>
+              <td>Option Constraint Validation</td>
+              <td class="num">0.00</td>
+              <td class="num">1.00</td>
+              <td class="num">0.75</td>
+              <td><span class="badge pass">VERIFIED</span></td>
+            </tr>
+            
+            <tr>
+              <td><code>click-json-help-formatter</code></td>
+              <td>Machine-Readable JSON Help Schema Introspection</td>
+              <td>Help Formatting &amp; Schema Introspection</td>
+              <td class="num">0.00</td>
+              <td class="num">1.00</td>
+              <td class="num">0.50</td>
+              <td><span class="badge pass">VERIFIED</span></td>
+            </tr>
+            
+            <tr>
+              <td><code>click-result-structured-metrics</code></td>
+              <td>Structured Execution Telemetry &amp; Assertions on CliRunner Result</td>
+              <td>Testing &amp; Observability</td>
+              <td class="num">0.00</td>
+              <td class="num">1.00</td>
+              <td class="num">0.67</td>
+              <td><span class="badge pass">VERIFIED</span></td>
+            </tr>
+            
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+name: Harbor v0.25.x Docker Verification
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify-harbor-tasks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout karya
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install karya and Harbor 0.25.x
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e . "pytest>=8.0,<9.0" "harbor==0.25.*"
+
+      - name: Clone pinned pallets/click 8.1.8
+        run: |
+          mkdir -p .cache
+          git clone --branch 8.1.8 --depth 5 https://github.com/pallets/click.git .cache/click
+
+      - name: Generate and validate 5 Harbor tasks (nop + oracle + mutant)
+        run: |
+          karya run-all --repo .cache/click --slug pallets/click --out output
+
+      - name: Run Harbor CLI nop & oracle inside Docker
+        run: |
+          mkdir -p harbor_logs
+          for task_dir in output/click-*; do
+            task_name=$(basename "$task_dir")
+            echo "=== Harbor nop: $task_name ==="
+            harbor run -p "$task_dir" -a nop -k 1 -o "harbor_logs/${task_name}-nop" --no-delete -y || true
+            echo "=== Harbor oracle: $task_name ==="
+            harbor run -p "$task_dir" -a oracle -k 1 -o "harbor_logs/${task_name}-oracle" --no-delete -y
+          done
+
+      - name: Upload validation & Harbor logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: harbor-verification-evidence
+          path: |
+            output/validation_report.json
+            output/report.html
+            harbor_logs/

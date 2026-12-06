@@ -1,0 +1,6 @@
+[
+  "tests/test_feature_aliases.py::test_command_aliases_invoke_and_list",
+  "tests/test_feature_aliases.py::test_alias_conflict_raises_value_error",
+  "tests/test_feature_aliases.py::test_help_displays_aliases_without_duplicate_rows",
+  "tests/test_feature_aliases.py::test_add_command_explicit_aliases_and_info_dict"
+]

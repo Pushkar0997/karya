@@ -1,0 +1,5 @@
+[
+  "tests/test_feature_result_metrics.py::test_result_duration_env_and_json_chaining",
+  "tests/test_feature_result_metrics.py::test_result_assert_success_failures",
+  "tests/test_feature_result_metrics.py::test_result_json_invalid_raises_value_error"
+]

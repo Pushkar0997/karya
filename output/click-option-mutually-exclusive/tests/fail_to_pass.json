@@ -1,0 +1,6 @@
+[
+  "tests/test_feature_mutually_exclusive.py::test_mutually_exclusive_conflict_raises_usage_error",
+  "tests/test_feature_mutually_exclusive.py::test_defaults_do_not_trigger_false_positive",
+  "tests/test_feature_mutually_exclusive.py::test_envvar_and_cli_conflict",
+  "tests/test_feature_mutually_exclusive.py::test_help_and_info_dict_include_mutual_exclusion"
+]

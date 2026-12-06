@@ -1,0 +1,25 @@
+version = "1.0"
+
+[metadata]
+task_id = "click-group-command-aliases"
+title = "First-Class Command Aliases on Group & Command"
+repository = "pallets/click"
+base_commit = "934813e4d421071a1b3db3973c02fe2721359a6e"
+author_name = "Pushkar Kumar"
+difficulty = "medium"
+category = "feature-development"
+license = "BSD-3-Clause"
+tags = ["python", "click", "group", "aliases", "routing"]
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory = "4G"
+storage = "10G"
+allow_internet = false

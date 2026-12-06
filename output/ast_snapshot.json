@@ -1,0 +1,5670 @@
+{
+  "repo_path": "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\karya\\.cache\\click",
+  "repo_slug": "pallets/click",
+  "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "package_root": "src/click",
+  "modules": [
+    {
+      "rel_path": "src/click/__init__.py",
+      "loc": 75,
+      "classes": [],
+      "functions": []
+    },
+    {
+      "rel_path": "src/click/_compat.py",
+      "loc": 623,
+      "classes": [
+        {
+          "name": "_NonClosingTextIOWrapper",
+          "bases": [
+            "io.TextIOWrapper"
+          ],
+          "lineno": 52,
+          "end_lineno": 75,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "stream",
+                "encoding",
+                "errors",
+                "force_readable",
+                "force_writable"
+              ],
+              "lineno": 53,
+              "end_lineno": 65,
+              "has_docstring": false
+            },
+            {
+              "name": "__del__",
+              "args": [
+                "self"
+              ],
+              "lineno": 67,
+              "end_lineno": 71,
+              "has_docstring": false
+            },
+            {
+              "name": "isatty",
+              "args": [
+                "self"
+              ],
+              "lineno": 73,
+              "end_lineno": 75,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "_FixupStream",
+          "bases": [],
+          "lineno": 78,
+          "end_lineno": 144,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "stream",
+                "force_readable",
+                "force_writable"
+              ],
+              "lineno": 88,
+              "end_lineno": 96,
+              "has_docstring": false
+            },
+            {
+              "name": "__getattr__",
+              "args": [
+                "self",
+                "name"
+              ],
+              "lineno": 98,
+              "end_lineno": 99,
+              "has_docstring": false
+            },
+            {
+              "name": "read1",
+              "args": [
+                "self",
+                "size"
+              ],
+              "lineno": 101,
+              "end_lineno": 107,
+              "has_docstring": false
+            },
+            {
+              "name": "readable",
+              "args": [
+                "self"
+              ],
+              "lineno": 109,
+              "end_lineno": 119,
+              "has_docstring": false
+            },
+            {
+              "name": "writable",
+              "args": [
+                "self"
+              ],
+              "lineno": 121,
+              "end_lineno": 134,
+              "has_docstring": false
+            },
+            {
+              "name": "seekable",
+              "args": [
+                "self"
+              ],
+              "lineno": 136,
+              "end_lineno": 144,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "_AtomicFile",
+          "bases": [],
+          "lineno": 454,
+          "end_lineno": 482,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "f",
+                "tmp_filename",
+                "real_filename"
+              ],
+              "lineno": 455,
+              "end_lineno": 459,
+              "has_docstring": false
+            },
+            {
+              "name": "name",
+              "args": [
+                "self"
+              ],
+              "lineno": 462,
+              "end_lineno": 463,
+              "has_docstring": false
+            },
+            {
+              "name": "close",
+              "args": [
+                "self",
+                "delete"
+              ],
+              "lineno": 465,
+              "end_lineno": 470,
+              "has_docstring": false
+            },
+            {
+              "name": "__getattr__",
+              "args": [
+                "self",
+                "name"
+              ],
+              "lineno": 472,
+              "end_lineno": 473,
+              "has_docstring": false
+            },
+            {
+              "name": "__enter__",
+              "args": [
+                "self"
+              ],
+              "lineno": 475,
+              "end_lineno": 476,
+              "has_docstring": false
+            },
+            {
+              "name": "__exit__",
+              "args": [
+                "self",
+                "exc_type"
+              ],
+              "lineno": 478,
+              "end_lineno": 479,
+              "has_docstring": false
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 481,
+              "end_lineno": 482,
+              "has_docstring": false
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_make_text_stream",
+          "args": [
+            "stream",
+            "encoding",
+            "errors",
+            "force_readable",
+            "force_writable"
+          ],
+          "lineno": 15,
+          "end_lineno": 33,
+          "has_docstring": false
+        },
+        {
+          "name": "is_ascii_encoding",
+          "args": [
+            "encoding"
+          ],
+          "lineno": 36,
+          "end_lineno": 41,
+          "has_docstring": true
+        },
+        {
+          "name": "get_best_encoding",
+          "args": [
+            "stream"
+          ],
+          "lineno": 44,
+          "end_lineno": 49,
+          "has_docstring": true
+        },
+        {
+          "name": "_is_binary_reader",
+          "args": [
+            "stream",
+            "default"
+          ],
+          "lineno": 147,
+          "end_lineno": 151,
+          "has_docstring": false
+        },
+        {
+          "name": "_is_binary_writer",
+          "args": [
+            "stream",
+            "default"
+          ],
+          "lineno": 156,
+          "end_lineno": 166,
+          "has_docstring": false
+        },
+        {
+          "name": "_find_binary_reader",
+          "args": [
+            "stream"
+          ],
+          "lineno": 169,
+          "end_lineno": 184,
+          "has_docstring": false
+        },
+        {
+          "name": "_find_binary_writer",
+          "args": [
+            "stream"
+          ],
+          "lineno": 187,
+          "end_lineno": 202,
+          "has_docstring": false
+        },
+        {
+          "name": "_stream_is_misconfigured",
+          "args": [
+            "stream"
+          ],
+          "lineno": 205,
+          "end_lineno": 211,
+          "has_docstring": true
+        },
+        {
+          "name": "_is_compat_stream_attr",
+          "args": [
+            "stream",
+            "attr",
+            "value"
+          ],
+          "lineno": 214,
+          "end_lineno": 220,
+          "has_docstring": true
+        },
+        {
+          "name": "_is_compatible_text_stream",
+          "args": [
+            "stream",
+            "encoding",
+            "errors"
+          ],
+          "lineno": 223,
+          "end_lineno": 231,
+          "has_docstring": true
+        },
+        {
+          "name": "_force_correct_text_stream",
+          "args": [
+            "text_stream",
+            "encoding",
+            "errors",
+            "is_binary",
+            "find_binary",
+            "force_readable",
+            "force_writable"
+          ],
+          "lineno": 234,
+          "end_lineno": 277,
+          "has_docstring": false
+        },
+        {
+          "name": "_force_correct_text_reader",
+          "args": [
+            "text_reader",
+            "encoding",
+            "errors",
+            "force_readable"
+          ],
+          "lineno": 280,
+          "end_lineno": 293,
+          "has_docstring": false
+        },
+        {
+          "name": "_force_correct_text_writer",
+          "args": [
+            "text_writer",
+            "encoding",
+            "errors",
+            "force_writable"
+          ],
+          "lineno": 296,
+          "end_lineno": 309,
+          "has_docstring": false
+        },
+        {
+          "name": "get_binary_stdin",
+          "args": [],
+          "lineno": 312,
+          "end_lineno": 316,
+          "has_docstring": false
+        },
+        {
+          "name": "get_binary_stdout",
+          "args": [],
+          "lineno": 319,
+          "end_lineno": 323,
+          "has_docstring": false
+        },
+        {
+          "name": "get_binary_stderr",
+          "args": [],
+          "lineno": 326,
+          "end_lineno": 330,
+          "has_docstring": false
+        },
+        {
+          "name": "get_text_stdin",
+          "args": [
+            "encoding",
+            "errors"
+          ],
+          "lineno": 333,
+          "end_lineno": 339,
+          "has_docstring": false
+        },
+        {
+          "name": "get_text_stdout",
+          "args": [
+            "encoding",
+            "errors"
+          ],
+          "lineno": 342,
+          "end_lineno": 348,
+          "has_docstring": false
+        },
+        {
+          "name": "get_text_stderr",
+          "args": [
+            "encoding",
+            "errors"
+          ],
+          "lineno": 351,
+          "end_lineno": 357,
+          "has_docstring": false
+        },
+        {
+          "name": "_wrap_io_open",
+          "args": [
+            "file",
+            "mode",
+            "encoding",
+            "errors"
+          ],
+          "lineno": 360,
+          "end_lineno": 370,
+          "has_docstring": true
+        },
+        {
+          "name": "open_stream",
+          "args": [
+            "filename",
+            "mode",
+            "encoding",
+            "errors",
+            "atomic"
+          ],
+          "lineno": 373,
+          "end_lineno": 451,
+          "has_docstring": false
+        },
+        {
+          "name": "strip_ansi",
+          "args": [
+            "value"
+          ],
+          "lineno": 485,
+          "end_lineno": 486,
+          "has_docstring": false
+        },
+        {
+          "name": "_is_jupyter_kernel_output",
+          "args": [
+            "stream"
+          ],
+          "lineno": 489,
+          "end_lineno": 493,
+          "has_docstring": false
+        },
+        {
+          "name": "should_strip_ansi",
+          "args": [
+            "stream",
+            "color"
+          ],
+          "lineno": 496,
+          "end_lineno": 503,
+          "has_docstring": false
+        },
+        {
+          "name": "term_len",
+          "args": [
+            "x"
+          ],
+          "lineno": 567,
+          "end_lineno": 568,
+          "has_docstring": false
+        },
+        {
+          "name": "isatty",
+          "args": [
+            "stream"
+          ],
+          "lineno": 571,
+          "end_lineno": 575,
+          "has_docstring": false
+        },
+        {
+          "name": "_make_cached_stream_func",
+          "args": [
+            "src_func",
+            "wrapper_func"
+          ],
+          "lineno": 578,
+          "end_lineno": 603,
+          "has_docstring": false
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/_termui_impl.py",
+      "loc": 788,
+      "classes": [
+        {
+          "name": "ProgressBar",
+          "bases": [
+            "t.Generic[V]"
+          ],
+          "lineno": 39,
+          "end_lineno": 359,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "iterable",
+                "length",
+                "fill_char",
+                "empty_char",
+                "bar_template",
+                "info_sep",
+                "show_eta",
+                "show_percent",
+                "show_pos",
+                "item_show_func",
+                "label",
+                "file",
+                "color",
+                "update_min_steps",
+                "width"
+              ],
+              "lineno": 40,
+              "end_lineno": 107,
+              "has_docstring": false
+            },
+            {
+              "name": "__enter__",
+              "args": [
+                "self"
+              ],
+              "lineno": 109,
+              "end_lineno": 112,
+              "has_docstring": false
+            },
+            {
+              "name": "__exit__",
+              "args": [
+                "self",
+                "exc_type",
+                "exc_value",
+                "tb"
+              ],
+              "lineno": 114,
+              "end_lineno": 120,
+              "has_docstring": false
+            },
+            {
+              "name": "__iter__",
+              "args": [
+                "self"
+              ],
+              "lineno": 122,
+              "end_lineno": 126,
+              "has_docstring": false
+            },
+            {
+              "name": "__next__",
+              "args": [
+                "self"
+              ],
+              "lineno": 128,
+              "end_lineno": 134,
+              "has_docstring": false
+            },
+            {
+              "name": "render_finish",
+              "args": [
+                "self"
+              ],
+              "lineno": 136,
+              "end_lineno": 140,
+              "has_docstring": false
+            },
+            {
+              "name": "pct",
+              "args": [
+                "self"
+              ],
+              "lineno": 143,
+              "end_lineno": 146,
+              "has_docstring": false
+            },
+            {
+              "name": "time_per_iteration",
+              "args": [
+                "self"
+              ],
+              "lineno": 149,
+              "end_lineno": 152,
+              "has_docstring": false
+            },
+            {
+              "name": "eta",
+              "args": [
+                "self"
+              ],
+              "lineno": 155,
+              "end_lineno": 158,
+              "has_docstring": false
+            },
+            {
+              "name": "format_eta",
+              "args": [
+                "self"
+              ],
+              "lineno": 160,
+              "end_lineno": 173,
+              "has_docstring": false
+            },
+            {
+              "name": "format_pos",
+              "args": [
+                "self"
+              ],
+              "lineno": 175,
+              "end_lineno": 179,
+              "has_docstring": false
+            },
+            {
+              "name": "format_pct",
+              "args": [
+                "self"
+              ],
+              "lineno": 181,
+              "end_lineno": 182,
+              "has_docstring": false
+            },
+            {
+              "name": "format_bar",
+              "args": [
+                "self"
+              ],
+              "lineno": 184,
+              "end_lineno": 201,
+              "has_docstring": false
+            },
+            {
+              "name": "format_progress_line",
+              "args": [
+                "self"
+              ],
+              "lineno": 203,
+              "end_lineno": 228,
+              "has_docstring": false
+            },
+            {
+              "name": "render_progress",
+              "args": [
+                "self"
+              ],
+              "lineno": 230,
+              "end_lineno": 273,
+              "has_docstring": false
+            },
+            {
+              "name": "make_step",
+              "args": [
+                "self",
+                "n_steps"
+              ],
+              "lineno": 275,
+              "end_lineno": 295,
+              "has_docstring": false
+            },
+            {
+              "name": "update",
+              "args": [
+                "self",
+                "n_steps",
+                "current_item"
+              ],
+              "lineno": 297,
+              "end_lineno": 321,
+              "has_docstring": true
+            },
+            {
+              "name": "finish",
+              "args": [
+                "self"
+              ],
+              "lineno": 323,
+              "end_lineno": 326,
+              "has_docstring": false
+            },
+            {
+              "name": "generator",
+              "args": [
+                "self"
+              ],
+              "lineno": 328,
+              "end_lineno": 359,
+              "has_docstring": true
+            }
+          ]
+        },
+        {
+          "name": "Editor",
+          "bases": [],
+          "lineno": 514,
+          "end_lineno": 608,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "editor",
+                "env",
+                "require_save",
+                "extension"
+              ],
+              "lineno": 515,
+              "end_lineno": 525,
+              "has_docstring": false
+            },
+            {
+              "name": "get_editor",
+              "args": [
+                "self"
+              ],
+              "lineno": 527,
+              "end_lineno": 539,
+              "has_docstring": false
+            },
+            {
+              "name": "edit_file",
+              "args": [
+                "self",
+                "filename"
+              ],
+              "lineno": 541,
+              "end_lineno": 561,
+              "has_docstring": false
+            },
+            {
+              "name": "edit",
+              "args": [
+                "self",
+                "text"
+              ],
+              "lineno": 563,
+              "end_lineno": 608,
+              "has_docstring": false
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "pager",
+          "args": [
+            "generator",
+            "color"
+          ],
+          "lineno": 362,
+          "end_lineno": 398,
+          "has_docstring": true
+        },
+        {
+          "name": "_pipepager",
+          "args": [
+            "generator",
+            "cmd",
+            "color"
+          ],
+          "lineno": 401,
+          "end_lineno": 463,
+          "has_docstring": true
+        },
+        {
+          "name": "_tempfilepager",
+          "args": [
+            "generator",
+            "cmd",
+            "color"
+          ],
+          "lineno": 466,
+          "end_lineno": 501,
+          "has_docstring": true
+        },
+        {
+          "name": "_nullpager",
+          "args": [
+            "stream",
+            "generator",
+            "color"
+          ],
+          "lineno": 504,
+          "end_lineno": 511,
+          "has_docstring": true
+        },
+        {
+          "name": "open_url",
+          "args": [
+            "url",
+            "wait",
+            "locate"
+          ],
+          "lineno": 611,
+          "end_lineno": 679,
+          "has_docstring": false
+        },
+        {
+          "name": "_translate_ch_to_exc",
+          "args": [
+            "ch"
+          ],
+          "lineno": 682,
+          "end_lineno": 692,
+          "has_docstring": false
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/_textwrap.py",
+      "loc": 49,
+      "classes": [
+        {
+          "name": "TextWrapper",
+          "bases": [
+            "textwrap.TextWrapper"
+          ],
+          "lineno": 6,
+          "end_lineno": 49,
+          "methods": [
+            {
+              "name": "_handle_long_word",
+              "args": [
+                "self",
+                "reversed_chunks",
+                "cur_line",
+                "cur_len",
+                "width"
+              ],
+              "lineno": 7,
+              "end_lineno": 23,
+              "has_docstring": false
+            },
+            {
+              "name": "extra_indent",
+              "args": [
+                "self",
+                "indent"
+              ],
+              "lineno": 26,
+              "end_lineno": 36,
+              "has_docstring": false
+            },
+            {
+              "name": "indent_only",
+              "args": [
+                "self",
+                "text"
+              ],
+              "lineno": 38,
+              "end_lineno": 49,
+              "has_docstring": false
+            }
+          ]
+        }
+      ],
+      "functions": []
+    },
+    {
+      "rel_path": "src/click/_winconsole.py",
+      "loc": 279,
+      "classes": [
+        {
+          "name": "_WindowsConsoleRawIOBase",
+          "bases": [
+            "io.RawIOBase"
+          ],
+          "lineno": 105,
+          "end_lineno": 111,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "handle"
+              ],
+              "lineno": 106,
+              "end_lineno": 107,
+              "has_docstring": false
+            },
+            {
+              "name": "isatty",
+              "args": [
+                "self"
+              ],
+              "lineno": 109,
+              "end_lineno": 111,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "_WindowsConsoleReader",
+          "bases": [
+            "_WindowsConsoleRawIOBase"
+          ],
+          "lineno": 114,
+          "end_lineno": 146,
+          "methods": [
+            {
+              "name": "readable",
+              "args": [
+                "self"
+              ],
+              "lineno": 115,
+              "end_lineno": 116,
+              "has_docstring": false
+            },
+            {
+              "name": "readinto",
+              "args": [
+                "self",
+                "b"
+              ],
+              "lineno": 118,
+              "end_lineno": 146,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "_WindowsConsoleWriter",
+          "bases": [
+            "_WindowsConsoleRawIOBase"
+          ],
+          "lineno": 149,
+          "end_lineno": 178,
+          "methods": [
+            {
+              "name": "writable",
+              "args": [
+                "self"
+              ],
+              "lineno": 150,
+              "end_lineno": 151,
+              "has_docstring": false
+            },
+            {
+              "name": "_get_error_message",
+              "args": [
+                "errno"
+              ],
+              "lineno": 154,
+              "end_lineno": 159,
+              "has_docstring": false
+            },
+            {
+              "name": "write",
+              "args": [
+                "self",
+                "b"
+              ],
+              "lineno": 161,
+              "end_lineno": 178,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "ConsoleStream",
+          "bases": [],
+          "lineno": 181,
+          "end_lineno": 210,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "text_stream",
+                "byte_stream"
+              ],
+              "lineno": 182,
+              "end_lineno": 184,
+              "has_docstring": false
+            },
+            {
+              "name": "name",
+              "args": [
+                "self"
+              ],
+              "lineno": 187,
+              "end_lineno": 188,
+              "has_docstring": false
+            },
+            {
+              "name": "write",
+              "args": [
+                "self",
+                "x"
+              ],
+              "lineno": 190,
+              "end_lineno": 197,
+              "has_docstring": false
+            },
+            {
+              "name": "writelines",
+              "args": [
+                "self",
+                "lines"
+              ],
+              "lineno": 199,
+              "end_lineno": 201,
+              "has_docstring": false
+            },
+            {
+              "name": "__getattr__",
+              "args": [
+                "self",
+                "name"
+              ],
+              "lineno": 203,
+              "end_lineno": 204,
+              "has_docstring": false
+            },
+            {
+              "name": "isatty",
+              "args": [
+                "self"
+              ],
+              "lineno": 206,
+              "end_lineno": 207,
+              "has_docstring": false
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 209,
+              "end_lineno": 210,
+              "has_docstring": false
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_get_text_stdin",
+          "args": [
+            "buffer_stream"
+          ],
+          "lineno": 213,
+          "end_lineno": 220,
+          "has_docstring": false
+        },
+        {
+          "name": "_get_text_stdout",
+          "args": [
+            "buffer_stream"
+          ],
+          "lineno": 223,
+          "end_lineno": 230,
+          "has_docstring": false
+        },
+        {
+          "name": "_get_text_stderr",
+          "args": [
+            "buffer_stream"
+          ],
+          "lineno": 233,
+          "end_lineno": 240,
+          "has_docstring": false
+        },
+        {
+          "name": "_is_console",
+          "args": [
+            "f"
+          ],
+          "lineno": 250,
+          "end_lineno": 260,
+          "has_docstring": false
+        },
+        {
+          "name": "_get_windows_console_stream",
+          "args": [
+            "f",
+            "encoding",
+            "errors"
+          ],
+          "lineno": 263,
+          "end_lineno": 279,
+          "has_docstring": false
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/core.py",
+      "loc": 3047,
+      "classes": [
+        {
+          "name": "ParameterSource",
+          "bases": [
+            "enum.Enum"
+          ],
+          "lineno": 143,
+          "end_lineno": 166,
+          "methods": []
+        },
+        {
+          "name": "Context",
+          "bases": [],
+          "lineno": 169,
+          "end_lineno": 834,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "command",
+                "parent",
+                "info_name",
+                "obj",
+                "auto_envvar_prefix",
+                "default_map",
+                "terminal_width",
+                "max_content_width",
+                "resilient_parsing",
+                "allow_extra_args",
+                "allow_interspersed_args",
+                "ignore_unknown_options",
+                "help_option_names",
+                "token_normalize_func",
+                "color",
+                "show_default"
+              ],
+              "lineno": 269,
+              "end_lineno": 439,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self"
+              ],
+              "lineno": 441,
+              "end_lineno": 460,
+              "has_docstring": true
+            },
+            {
+              "name": "__enter__",
+              "args": [
+                "self"
+              ],
+              "lineno": 462,
+              "end_lineno": 465,
+              "has_docstring": false
+            },
+            {
+              "name": "__exit__",
+              "args": [
+                "self",
+                "exc_type",
+                "exc_value",
+                "tb"
+              ],
+              "lineno": 467,
+              "end_lineno": 476,
+              "has_docstring": false
+            },
+            {
+              "name": "scope",
+              "args": [
+                "self",
+                "cleanup"
+              ],
+              "lineno": 479,
+              "end_lineno": 514,
+              "has_docstring": true
+            },
+            {
+              "name": "meta",
+              "args": [
+                "self"
+              ],
+              "lineno": 517,
+              "end_lineno": 542,
+              "has_docstring": true
+            },
+            {
+              "name": "make_formatter",
+              "args": [
+                "self"
+              ],
+              "lineno": 544,
+              "end_lineno": 556,
+              "has_docstring": true
+            },
+            {
+              "name": "with_resource",
+              "args": [
+                "self",
+                "context_manager"
+              ],
+              "lineno": 558,
+              "end_lineno": 585,
+              "has_docstring": true
+            },
+            {
+              "name": "call_on_close",
+              "args": [
+                "self",
+                "f"
+              ],
+              "lineno": 587,
+              "end_lineno": 597,
+              "has_docstring": true
+            },
+            {
+              "name": "close",
+              "args": [
+                "self"
+              ],
+              "lineno": 599,
+              "end_lineno": 606,
+              "has_docstring": true
+            },
+            {
+              "name": "command_path",
+              "args": [
+                "self"
+              ],
+              "lineno": 609,
+              "end_lineno": 625,
+              "has_docstring": true
+            },
+            {
+              "name": "find_root",
+              "args": [
+                "self"
+              ],
+              "lineno": 627,
+              "end_lineno": 632,
+              "has_docstring": true
+            },
+            {
+              "name": "find_object",
+              "args": [
+                "self",
+                "object_type"
+              ],
+              "lineno": 634,
+              "end_lineno": 644,
+              "has_docstring": true
+            },
+            {
+              "name": "ensure_object",
+              "args": [
+                "self",
+                "object_type"
+              ],
+              "lineno": 646,
+              "end_lineno": 653,
+              "has_docstring": true
+            },
+            {
+              "name": "lookup_default",
+              "args": [
+                "self",
+                "name",
+                "call"
+              ],
+              "lineno": 656,
+              "end_lineno": 658,
+              "has_docstring": false
+            },
+            {
+              "name": "lookup_default",
+              "args": [
+                "self",
+                "name",
+                "call"
+              ],
+              "lineno": 661,
+              "end_lineno": 663,
+              "has_docstring": false
+            },
+            {
+              "name": "lookup_default",
+              "args": [
+                "self",
+                "name",
+                "call"
+              ],
+              "lineno": 665,
+              "end_lineno": 683,
+              "has_docstring": true
+            },
+            {
+              "name": "fail",
+              "args": [
+                "self",
+                "message"
+              ],
+              "lineno": 685,
+              "end_lineno": 691,
+              "has_docstring": true
+            },
+            {
+              "name": "abort",
+              "args": [
+                "self"
+              ],
+              "lineno": 693,
+              "end_lineno": 695,
+              "has_docstring": true
+            },
+            {
+              "name": "exit",
+              "args": [
+                "self",
+                "code"
+              ],
+              "lineno": 697,
+              "end_lineno": 699,
+              "has_docstring": true
+            },
+            {
+              "name": "get_usage",
+              "args": [
+                "self"
+              ],
+              "lineno": 701,
+              "end_lineno": 705,
+              "has_docstring": true
+            },
+            {
+              "name": "get_help",
+              "args": [
+                "self"
+              ],
+              "lineno": 707,
+              "end_lineno": 711,
+              "has_docstring": true
+            },
+            {
+              "name": "_make_sub_context",
+              "args": [
+                "self",
+                "command"
+              ],
+              "lineno": 713,
+              "end_lineno": 719,
+              "has_docstring": true
+            },
+            {
+              "name": "invoke",
+              "args": [
+                "__self",
+                "__callback"
+              ],
+              "lineno": 722,
+              "end_lineno": 727,
+              "has_docstring": false
+            },
+            {
+              "name": "invoke",
+              "args": [
+                "__self",
+                "__callback"
+              ],
+              "lineno": 730,
+              "end_lineno": 735,
+              "has_docstring": false
+            },
+            {
+              "name": "invoke",
+              "args": [
+                "__self",
+                "__callback"
+              ],
+              "lineno": 737,
+              "end_lineno": 788,
+              "has_docstring": true
+            },
+            {
+              "name": "forward",
+              "args": [
+                "__self",
+                "__cmd"
+              ],
+              "lineno": 790,
+              "end_lineno": 807,
+              "has_docstring": true
+            },
+            {
+              "name": "set_parameter_source",
+              "args": [
+                "self",
+                "name",
+                "source"
+              ],
+              "lineno": 809,
+              "end_lineno": 816,
+              "has_docstring": true
+            },
+            {
+              "name": "get_parameter_source",
+              "args": [
+                "self",
+                "name"
+              ],
+              "lineno": 818,
+              "end_lineno": 834,
+              "has_docstring": true
+            }
+          ]
+        },
+        {
+          "name": "BaseCommand",
+          "bases": [],
+          "lineno": 837,
+          "end_lineno": 1161,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "name",
+                "context_settings"
+              ],
+              "lineno": 870,
+              "end_lineno": 885,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 887,
+              "end_lineno": 899,
+              "has_docstring": true
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 901,
+              "end_lineno": 902,
+              "has_docstring": false
+            },
+            {
+              "name": "get_usage",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 904,
+              "end_lineno": 905,
+              "has_docstring": false
+            },
+            {
+              "name": "get_help",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 907,
+              "end_lineno": 908,
+              "has_docstring": false
+            },
+            {
+              "name": "make_context",
+              "args": [
+                "self",
+                "info_name",
+                "args",
+                "parent"
+              ],
+              "lineno": 910,
+              "end_lineno": 950,
+              "has_docstring": true
+            },
+            {
+              "name": "parse_args",
+              "args": [
+                "self",
+                "ctx",
+                "args"
+              ],
+              "lineno": 952,
+              "end_lineno": 957,
+              "has_docstring": true
+            },
+            {
+              "name": "invoke",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 959,
+              "end_lineno": 963,
+              "has_docstring": true
+            },
+            {
+              "name": "shell_complete",
+              "args": [
+                "self",
+                "ctx",
+                "incomplete"
+              ],
+              "lineno": 965,
+              "end_lineno": 992,
+              "has_docstring": true
+            },
+            {
+              "name": "main",
+              "args": [
+                "self",
+                "args",
+                "prog_name",
+                "complete_var",
+                "standalone_mode"
+              ],
+              "lineno": 995,
+              "end_lineno": 1002,
+              "has_docstring": false
+            },
+            {
+              "name": "main",
+              "args": [
+                "self",
+                "args",
+                "prog_name",
+                "complete_var",
+                "standalone_mode"
+              ],
+              "lineno": 1005,
+              "end_lineno": 1012,
+              "has_docstring": false
+            },
+            {
+              "name": "main",
+              "args": [
+                "self",
+                "args",
+                "prog_name",
+                "complete_var",
+                "standalone_mode",
+                "windows_expand_args"
+              ],
+              "lineno": 1014,
+              "end_lineno": 1125,
+              "has_docstring": true
+            },
+            {
+              "name": "_main_shell_completion",
+              "args": [
+                "self",
+                "ctx_args",
+                "prog_name",
+                "complete_var"
+              ],
+              "lineno": 1127,
+              "end_lineno": 1157,
+              "has_docstring": true
+            },
+            {
+              "name": "__call__",
+              "args": [
+                "self"
+              ],
+              "lineno": 1159,
+              "end_lineno": 1161,
+              "has_docstring": true
+            }
+          ]
+        },
+        {
+          "name": "Command",
+          "bases": [
+            "BaseCommand"
+          ],
+          "lineno": 1164,
+          "end_lineno": 1478,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "name",
+                "context_settings",
+                "callback",
+                "params",
+                "help",
+                "epilog",
+                "short_help",
+                "options_metavar",
+                "add_help_option",
+                "no_args_is_help",
+                "hidden",
+                "deprecated"
+              ],
+              "lineno": 1206,
+              "end_lineno": 1237,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1239,
+              "end_lineno": 1249,
+              "has_docstring": false
+            },
+            {
+              "name": "get_usage",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1251,
+              "end_lineno": 1258,
+              "has_docstring": true
+            },
+            {
+              "name": "get_params",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1260,
+              "end_lineno": 1267,
+              "has_docstring": false
+            },
+            {
+              "name": "format_usage",
+              "args": [
+                "self",
+                "ctx",
+                "formatter"
+              ],
+              "lineno": 1269,
+              "end_lineno": 1275,
+              "has_docstring": true
+            },
+            {
+              "name": "collect_usage_pieces",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1277,
+              "end_lineno": 1286,
+              "has_docstring": true
+            },
+            {
+              "name": "get_help_option_names",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1288,
+              "end_lineno": 1294,
+              "has_docstring": true
+            },
+            {
+              "name": "get_help_option",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1296,
+              "end_lineno": 1319,
+              "has_docstring": true
+            },
+            {
+              "name": "make_parser",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1321,
+              "end_lineno": 1326,
+              "has_docstring": true
+            },
+            {
+              "name": "get_help",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1328,
+              "end_lineno": 1335,
+              "has_docstring": true
+            },
+            {
+              "name": "get_short_help_str",
+              "args": [
+                "self",
+                "limit"
+              ],
+              "lineno": 1337,
+              "end_lineno": 1351,
+              "has_docstring": true
+            },
+            {
+              "name": "format_help",
+              "args": [
+                "self",
+                "ctx",
+                "formatter"
+              ],
+              "lineno": 1353,
+              "end_lineno": 1368,
+              "has_docstring": true
+            },
+            {
+              "name": "format_help_text",
+              "args": [
+                "self",
+                "ctx",
+                "formatter"
+              ],
+              "lineno": 1370,
+              "end_lineno": 1385,
+              "has_docstring": true
+            },
+            {
+              "name": "format_options",
+              "args": [
+                "self",
+                "ctx",
+                "formatter"
+              ],
+              "lineno": 1387,
+              "end_lineno": 1397,
+              "has_docstring": true
+            },
+            {
+              "name": "format_epilog",
+              "args": [
+                "self",
+                "ctx",
+                "formatter"
+              ],
+              "lineno": 1399,
+              "end_lineno": 1406,
+              "has_docstring": true
+            },
+            {
+              "name": "parse_args",
+              "args": [
+                "self",
+                "ctx",
+                "args"
+              ],
+              "lineno": 1408,
+              "end_lineno": 1430,
+              "has_docstring": false
+            },
+            {
+              "name": "invoke",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1432,
+              "end_lineno": 1443,
+              "has_docstring": true
+            },
+            {
+              "name": "shell_complete",
+              "args": [
+                "self",
+                "ctx",
+                "incomplete"
+              ],
+              "lineno": 1445,
+              "end_lineno": 1478,
+              "has_docstring": true
+            }
+          ]
+        },
+        {
+          "name": "MultiCommand",
+          "bases": [
+            "Command"
+          ],
+          "lineno": 1481,
+          "end_lineno": 1787,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "name",
+                "invoke_without_command",
+                "no_args_is_help",
+                "subcommand_metavar",
+                "chain",
+                "result_callback"
+              ],
+              "lineno": 1510,
+              "end_lineno": 1546,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1548,
+              "end_lineno": 1564,
+              "has_docstring": false
+            },
+            {
+              "name": "collect_usage_pieces",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1566,
+              "end_lineno": 1569,
+              "has_docstring": false
+            },
+            {
+              "name": "format_options",
+              "args": [
+                "self",
+                "ctx",
+                "formatter"
+              ],
+              "lineno": 1571,
+              "end_lineno": 1573,
+              "has_docstring": false
+            },
+            {
+              "name": "result_callback",
+              "args": [
+                "self",
+                "replace"
+              ],
+              "lineno": 1575,
+              "end_lineno": 1618,
+              "has_docstring": true
+            },
+            {
+              "name": "format_commands",
+              "args": [
+                "self",
+                "ctx",
+                "formatter"
+              ],
+              "lineno": 1620,
+              "end_lineno": 1646,
+              "has_docstring": true
+            },
+            {
+              "name": "parse_args",
+              "args": [
+                "self",
+                "ctx",
+                "args"
+              ],
+              "lineno": 1648,
+              "end_lineno": 1661,
+              "has_docstring": false
+            },
+            {
+              "name": "invoke",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1663,
+              "end_lineno": 1729,
+              "has_docstring": false
+            },
+            {
+              "name": "resolve_command",
+              "args": [
+                "self",
+                "ctx",
+                "args"
+              ],
+              "lineno": 1731,
+              "end_lineno": 1756,
+              "has_docstring": false
+            },
+            {
+              "name": "get_command",
+              "args": [
+                "self",
+                "ctx",
+                "cmd_name"
+              ],
+              "lineno": 1758,
+              "end_lineno": 1762,
+              "has_docstring": true
+            },
+            {
+              "name": "list_commands",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1764,
+              "end_lineno": 1768,
+              "has_docstring": true
+            },
+            {
+              "name": "shell_complete",
+              "args": [
+                "self",
+                "ctx",
+                "incomplete"
+              ],
+              "lineno": 1770,
+              "end_lineno": 1787,
+              "has_docstring": true
+            }
+          ]
+        },
+        {
+          "name": "Group",
+          "bases": [
+            "MultiCommand"
+          ],
+          "lineno": 1790,
+          "end_lineno": 1959,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "name",
+                "commands"
+              ],
+              "lineno": 1826,
+              "end_lineno": 1842,
+              "has_docstring": false
+            },
+            {
+              "name": "add_command",
+              "args": [
+                "self",
+                "cmd",
+                "name"
+              ],
+              "lineno": 1844,
+              "end_lineno": 1852,
+              "has_docstring": true
+            },
+            {
+              "name": "command",
+              "args": [
+                "self",
+                "__func"
+              ],
+              "lineno": 1855,
+              "end_lineno": 1855,
+              "has_docstring": false
+            },
+            {
+              "name": "command",
+              "args": [
+                "self"
+              ],
+              "lineno": 1858,
+              "end_lineno": 1860,
+              "has_docstring": false
+            },
+            {
+              "name": "command",
+              "args": [
+                "self"
+              ],
+              "lineno": 1862,
+              "end_lineno": 1901,
+              "has_docstring": true
+            },
+            {
+              "name": "group",
+              "args": [
+                "self",
+                "__func"
+              ],
+              "lineno": 1904,
+              "end_lineno": 1904,
+              "has_docstring": false
+            },
+            {
+              "name": "group",
+              "args": [
+                "self"
+              ],
+              "lineno": 1907,
+              "end_lineno": 1909,
+              "has_docstring": false
+            },
+            {
+              "name": "group",
+              "args": [
+                "self"
+              ],
+              "lineno": 1911,
+              "end_lineno": 1953,
+              "has_docstring": true
+            },
+            {
+              "name": "get_command",
+              "args": [
+                "self",
+                "ctx",
+                "cmd_name"
+              ],
+              "lineno": 1955,
+              "end_lineno": 1956,
+              "has_docstring": false
+            },
+            {
+              "name": "list_commands",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1958,
+              "end_lineno": 1959,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "CommandCollection",
+          "bases": [
+            "MultiCommand"
+          ],
+          "lineno": 1962,
+          "end_lineno": 2004,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "name",
+                "sources"
+              ],
+              "lineno": 1972,
+              "end_lineno": 1980,
+              "has_docstring": false
+            },
+            {
+              "name": "add_source",
+              "args": [
+                "self",
+                "multi_cmd"
+              ],
+              "lineno": 1982,
+              "end_lineno": 1984,
+              "has_docstring": true
+            },
+            {
+              "name": "get_command",
+              "args": [
+                "self",
+                "ctx",
+                "cmd_name"
+              ],
+              "lineno": 1986,
+              "end_lineno": 1996,
+              "has_docstring": false
+            },
+            {
+              "name": "list_commands",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 1998,
+              "end_lineno": 2004,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "Parameter",
+          "bases": [],
+          "lineno": 2017,
+          "end_lineno": 2449,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "param_decls",
+                "type",
+                "required",
+                "default",
+                "callback",
+                "nargs",
+                "multiple",
+                "metavar",
+                "expose_value",
+                "is_eager",
+                "envvar",
+                "shell_complete"
+              ],
+              "lineno": 2093,
+              "end_lineno": 2179,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self"
+              ],
+              "lineno": 2181,
+              "end_lineno": 2201,
+              "has_docstring": true
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 2203,
+              "end_lineno": 2204,
+              "has_docstring": false
+            },
+            {
+              "name": "_parse_decls",
+              "args": [
+                "self",
+                "decls",
+                "expose_value"
+              ],
+              "lineno": 2206,
+              "end_lineno": 2209,
+              "has_docstring": false
+            },
+            {
+              "name": "human_readable_name",
+              "args": [
+                "self"
+              ],
+              "lineno": 2212,
+              "end_lineno": 2216,
+              "has_docstring": true
+            },
+            {
+              "name": "make_metavar",
+              "args": [
+                "self"
+              ],
+              "lineno": 2218,
+              "end_lineno": 2230,
+              "has_docstring": false
+            },
+            {
+              "name": "get_default",
+              "args": [
+                "self",
+                "ctx",
+                "call"
+              ],
+              "lineno": 2233,
+              "end_lineno": 2235,
+              "has_docstring": false
+            },
+            {
+              "name": "get_default",
+              "args": [
+                "self",
+                "ctx",
+                "call"
+              ],
+              "lineno": 2238,
+              "end_lineno": 2240,
+              "has_docstring": false
+            },
+            {
+              "name": "get_default",
+              "args": [
+                "self",
+                "ctx",
+                "call"
+              ],
+              "lineno": 2242,
+              "end_lineno": 2273,
+              "has_docstring": true
+            },
+            {
+              "name": "add_to_parser",
+              "args": [
+                "self",
+                "parser",
+                "ctx"
+              ],
+              "lineno": 2275,
+              "end_lineno": 2276,
+              "has_docstring": false
+            },
+            {
+              "name": "consume_value",
+              "args": [
+                "self",
+                "ctx",
+                "opts"
+              ],
+              "lineno": 2278,
+              "end_lineno": 2296,
+              "has_docstring": false
+            },
+            {
+              "name": "type_cast_value",
+              "args": [
+                "self",
+                "ctx",
+                "value"
+              ],
+              "lineno": 2298,
+              "end_lineno": 2347,
+              "has_docstring": true
+            },
+            {
+              "name": "value_is_missing",
+              "args": [
+                "self",
+                "value"
+              ],
+              "lineno": 2349,
+              "end_lineno": 2356,
+              "has_docstring": false
+            },
+            {
+              "name": "process_value",
+              "args": [
+                "self",
+                "ctx",
+                "value"
+              ],
+              "lineno": 2358,
+              "end_lineno": 2367,
+              "has_docstring": false
+            },
+            {
+              "name": "resolve_envvar_value",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 2369,
+              "end_lineno": 2385,
+              "has_docstring": false
+            },
+            {
+              "name": "value_from_envvar",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 2387,
+              "end_lineno": 2393,
+              "has_docstring": false
+            },
+            {
+              "name": "handle_parse_result",
+              "args": [
+                "self",
+                "ctx",
+                "opts",
+                "args"
+              ],
+              "lineno": 2395,
+              "end_lineno": 2413,
+              "has_docstring": false
+            },
+            {
+              "name": "get_help_record",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 2415,
+              "end_lineno": 2416,
+              "has_docstring": false
+            },
+            {
+              "name": "get_usage_pieces",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 2418,
+              "end_lineno": 2419,
+              "has_docstring": false
+            },
+            {
+              "name": "get_error_hint",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 2421,
+              "end_lineno": 2426,
+              "has_docstring": true
+            },
+            {
+              "name": "shell_complete",
+              "args": [
+                "self",
+                "ctx",
+                "incomplete"
+              ],
+              "lineno": 2428,
+              "end_lineno": 2449,
+              "has_docstring": true
+            }
+          ]
+        },
+        {
+          "name": "Option",
+          "bases": [
+            "Parameter"
+          ],
+          "lineno": 2452,
+          "end_lineno": 2971,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "param_decls",
+                "show_default",
+                "prompt",
+                "confirmation_prompt",
+                "prompt_required",
+                "hide_input",
+                "is_flag",
+                "flag_value",
+                "multiple",
+                "count",
+                "allow_from_autoenv",
+                "type",
+                "help",
+                "hidden",
+                "show_choices",
+                "show_envvar"
+              ],
+              "lineno": 2515,
+              "end_lineno": 2631,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self"
+              ],
+              "lineno": 2633,
+              "end_lineno": 2643,
+              "has_docstring": false
+            },
+            {
+              "name": "_parse_decls",
+              "args": [
+                "self",
+                "decls",
+                "expose_value"
+              ],
+              "lineno": 2645,
+              "end_lineno": 2698,
+              "has_docstring": false
+            },
+            {
+              "name": "add_to_parser",
+              "args": [
+                "self",
+                "parser",
+                "ctx"
+              ],
+              "lineno": 2700,
+              "end_lineno": 2737,
+              "has_docstring": false
+            },
+            {
+              "name": "get_help_record",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 2739,
+              "end_lineno": 2847,
+              "has_docstring": false
+            },
+            {
+              "name": "get_default",
+              "args": [
+                "self",
+                "ctx",
+                "call"
+              ],
+              "lineno": 2850,
+              "end_lineno": 2852,
+              "has_docstring": false
+            },
+            {
+              "name": "get_default",
+              "args": [
+                "self",
+                "ctx",
+                "call"
+              ],
+              "lineno": 2855,
+              "end_lineno": 2857,
+              "has_docstring": false
+            },
+            {
+              "name": "get_default",
+              "args": [
+                "self",
+                "ctx",
+                "call"
+              ],
+              "lineno": 2859,
+              "end_lineno": 2873,
+              "has_docstring": false
+            },
+            {
+              "name": "prompt_for_value",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 2875,
+              "end_lineno": 2899,
+              "has_docstring": true
+            },
+            {
+              "name": "resolve_envvar_value",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 2901,
+              "end_lineno": 2918,
+              "has_docstring": false
+            },
+            {
+              "name": "value_from_envvar",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 2920,
+              "end_lineno": 2934,
+              "has_docstring": false
+            },
+            {
+              "name": "consume_value",
+              "args": [
+                "self",
+                "ctx",
+                "opts"
+              ],
+              "lineno": 2936,
+              "end_lineno": 2971,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "Argument",
+          "bases": [
+            "Parameter"
+          ],
+          "lineno": 2974,
+          "end_lineno": 3047,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "param_decls",
+                "required"
+              ],
+              "lineno": 2984,
+              "end_lineno": 3003,
+              "has_docstring": false
+            },
+            {
+              "name": "human_readable_name",
+              "args": [
+                "self"
+              ],
+              "lineno": 3006,
+              "end_lineno": 3009,
+              "has_docstring": false
+            },
+            {
+              "name": "make_metavar",
+              "args": [
+                "self"
+              ],
+              "lineno": 3011,
+              "end_lineno": 3021,
+              "has_docstring": false
+            },
+            {
+              "name": "_parse_decls",
+              "args": [
+                "self",
+                "decls",
+                "expose_value"
+              ],
+              "lineno": 3023,
+              "end_lineno": 3038,
+              "has_docstring": false
+            },
+            {
+              "name": "get_usage_pieces",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 3040,
+              "end_lineno": 3041,
+              "has_docstring": false
+            },
+            {
+              "name": "get_error_hint",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 3043,
+              "end_lineno": 3044,
+              "has_docstring": false
+            },
+            {
+              "name": "add_to_parser",
+              "args": [
+                "self",
+                "parser",
+                "ctx"
+              ],
+              "lineno": 3046,
+              "end_lineno": 3047,
+              "has_docstring": false
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_complete_visible_commands",
+          "args": [
+            "ctx",
+            "incomplete"
+          ],
+          "lineno": 50,
+          "end_lineno": 66,
+          "has_docstring": true
+        },
+        {
+          "name": "_check_multicommand",
+          "args": [
+            "base_command",
+            "cmd_name",
+            "cmd",
+            "register"
+          ],
+          "lineno": 69,
+          "end_lineno": 90,
+          "has_docstring": false
+        },
+        {
+          "name": "batch",
+          "args": [
+            "iterable",
+            "batch_size"
+          ],
+          "lineno": 93,
+          "end_lineno": 94,
+          "has_docstring": false
+        },
+        {
+          "name": "augment_usage_errors",
+          "args": [
+            "ctx",
+            "param"
+          ],
+          "lineno": 98,
+          "end_lineno": 113,
+          "has_docstring": true
+        },
+        {
+          "name": "iter_params_for_processing",
+          "args": [
+            "invocation_order",
+            "declaration_order"
+          ],
+          "lineno": 116,
+          "end_lineno": 140,
+          "has_docstring": true
+        },
+        {
+          "name": "_check_iter",
+          "args": [
+            "value"
+          ],
+          "lineno": 2007,
+          "end_lineno": 2014,
+          "has_docstring": true
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/decorators.py",
+      "loc": 562,
+      "classes": [
+        {
+          "name": "HelpOption",
+          "bases": [
+            "Option"
+          ],
+          "lineno": 525,
+          "end_lineno": 551,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "param_decls"
+              ],
+              "lineno": 530,
+              "end_lineno": 544,
+              "has_docstring": false
+            },
+            {
+              "name": "show_help",
+              "args": [
+                "ctx",
+                "param",
+                "value"
+              ],
+              "lineno": 547,
+              "end_lineno": 551,
+              "has_docstring": true
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "pass_context",
+          "args": [
+            "f"
+          ],
+          "lineno": 27,
+          "end_lineno": 35,
+          "has_docstring": true
+        },
+        {
+          "name": "pass_obj",
+          "args": [
+            "f"
+          ],
+          "lineno": 38,
+          "end_lineno": 47,
+          "has_docstring": true
+        },
+        {
+          "name": "make_pass_decorator",
+          "args": [
+            "object_type",
+            "ensure"
+          ],
+          "lineno": 50,
+          "end_lineno": 96,
+          "has_docstring": true
+        },
+        {
+          "name": "pass_meta_key",
+          "args": [
+            "key",
+            "doc_description"
+          ],
+          "lineno": 99,
+          "end_lineno": 129,
+          "has_docstring": true
+        },
+        {
+          "name": "command",
+          "args": [
+            "name"
+          ],
+          "lineno": 137,
+          "end_lineno": 137,
+          "has_docstring": false
+        },
+        {
+          "name": "command",
+          "args": [
+            "name",
+            "cls"
+          ],
+          "lineno": 143,
+          "end_lineno": 147,
+          "has_docstring": false
+        },
+        {
+          "name": "command",
+          "args": [
+            "name",
+            "cls"
+          ],
+          "lineno": 152,
+          "end_lineno": 157,
+          "has_docstring": false
+        },
+        {
+          "name": "command",
+          "args": [
+            "name",
+            "cls"
+          ],
+          "lineno": 162,
+          "end_lineno": 164,
+          "has_docstring": false
+        },
+        {
+          "name": "command",
+          "args": [
+            "name",
+            "cls"
+          ],
+          "lineno": 167,
+          "end_lineno": 246,
+          "has_docstring": true
+        },
+        {
+          "name": "group",
+          "args": [
+            "name"
+          ],
+          "lineno": 254,
+          "end_lineno": 254,
+          "has_docstring": false
+        },
+        {
+          "name": "group",
+          "args": [
+            "name",
+            "cls"
+          ],
+          "lineno": 260,
+          "end_lineno": 264,
+          "has_docstring": false
+        },
+        {
+          "name": "group",
+          "args": [
+            "name",
+            "cls"
+          ],
+          "lineno": 269,
+          "end_lineno": 274,
+          "has_docstring": false
+        },
+        {
+          "name": "group",
+          "args": [
+            "name",
+            "cls"
+          ],
+          "lineno": 279,
+          "end_lineno": 281,
+          "has_docstring": false
+        },
+        {
+          "name": "group",
+          "args": [
+            "name",
+            "cls"
+          ],
+          "lineno": 284,
+          "end_lineno": 302,
+          "has_docstring": true
+        },
+        {
+          "name": "_param_memo",
+          "args": [
+            "f",
+            "param"
+          ],
+          "lineno": 305,
+          "end_lineno": 312,
+          "has_docstring": false
+        },
+        {
+          "name": "argument",
+          "args": [
+            "cls"
+          ],
+          "lineno": 315,
+          "end_lineno": 340,
+          "has_docstring": true
+        },
+        {
+          "name": "option",
+          "args": [
+            "cls"
+          ],
+          "lineno": 343,
+          "end_lineno": 368,
+          "has_docstring": true
+        },
+        {
+          "name": "confirmation_option",
+          "args": [],
+          "lineno": 371,
+          "end_lineno": 392,
+          "has_docstring": true
+        },
+        {
+          "name": "password_option",
+          "args": [],
+          "lineno": 395,
+          "end_lineno": 409,
+          "has_docstring": true
+        },
+        {
+          "name": "version_option",
+          "args": [
+            "version",
+            "package_name",
+            "prog_name",
+            "message"
+          ],
+          "lineno": 412,
+          "end_lineno": 522,
+          "has_docstring": true
+        },
+        {
+          "name": "help_option",
+          "args": [],
+          "lineno": 554,
+          "end_lineno": 562,
+          "has_docstring": true
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/exceptions.py",
+      "loc": 296,
+      "classes": [
+        {
+          "name": "ClickException",
+          "bases": [
+            "Exception"
+          ],
+          "lineno": 25,
+          "end_lineno": 52,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "message"
+              ],
+              "lineno": 31,
+              "end_lineno": 36,
+              "has_docstring": false
+            },
+            {
+              "name": "format_message",
+              "args": [
+                "self"
+              ],
+              "lineno": 38,
+              "end_lineno": 39,
+              "has_docstring": false
+            },
+            {
+              "name": "__str__",
+              "args": [
+                "self"
+              ],
+              "lineno": 41,
+              "end_lineno": 42,
+              "has_docstring": false
+            },
+            {
+              "name": "show",
+              "args": [
+                "self",
+                "file"
+              ],
+              "lineno": 44,
+              "end_lineno": 52,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "UsageError",
+          "bases": [
+            "ClickException"
+          ],
+          "lineno": 55,
+          "end_lineno": 91,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "message",
+                "ctx"
+              ],
+              "lineno": 66,
+              "end_lineno": 69,
+              "has_docstring": false
+            },
+            {
+              "name": "show",
+              "args": [
+                "self",
+                "file"
+              ],
+              "lineno": 71,
+              "end_lineno": 91,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "BadParameter",
+          "bases": [
+            "UsageError"
+          ],
+          "lineno": 94,
+          "end_lineno": 133,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "message",
+                "ctx",
+                "param",
+                "param_hint"
+              ],
+              "lineno": 112,
+              "end_lineno": 121,
+              "has_docstring": false
+            },
+            {
+              "name": "format_message",
+              "args": [
+                "self"
+              ],
+              "lineno": 123,
+              "end_lineno": 133,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "MissingParameter",
+          "bases": [
+            "BadParameter"
+          ],
+          "lineno": 136,
+          "end_lineno": 202,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "message",
+                "ctx",
+                "param",
+                "param_hint",
+                "param_type"
+              ],
+              "lineno": 148,
+              "end_lineno": 157,
+              "has_docstring": false
+            },
+            {
+              "name": "format_message",
+              "args": [
+                "self"
+              ],
+              "lineno": 159,
+              "end_lineno": 195,
+              "has_docstring": false
+            },
+            {
+              "name": "__str__",
+              "args": [
+                "self"
+              ],
+              "lineno": 197,
+              "end_lineno": 202,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "NoSuchOption",
+          "bases": [
+            "UsageError"
+          ],
+          "lineno": 205,
+          "end_lineno": 236,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "option_name",
+                "message",
+                "possibilities",
+                "ctx"
+              ],
+              "lineno": 212,
+              "end_lineno": 224,
+              "has_docstring": false
+            },
+            {
+              "name": "format_message",
+              "args": [
+                "self"
+              ],
+              "lineno": 226,
+              "end_lineno": 236,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "BadOptionUsage",
+          "bases": [
+            "UsageError"
+          ],
+          "lineno": 239,
+          "end_lineno": 253,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "option_name",
+                "message",
+                "ctx"
+              ],
+              "lineno": 249,
+              "end_lineno": 253,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "BadArgumentUsage",
+          "bases": [
+            "UsageError"
+          ],
+          "lineno": 256,
+          "end_lineno": 262,
+          "methods": []
+        },
+        {
+          "name": "FileError",
+          "bases": [
+            "ClickException"
+          ],
+          "lineno": 265,
+          "end_lineno": 279,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "filename",
+                "hint"
+              ],
+              "lineno": 268,
+              "end_lineno": 274,
+              "has_docstring": false
+            },
+            {
+              "name": "format_message",
+              "args": [
+                "self"
+              ],
+              "lineno": 276,
+              "end_lineno": 279,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "Abort",
+          "bases": [
+            "RuntimeError"
+          ],
+          "lineno": 282,
+          "end_lineno": 283,
+          "methods": []
+        },
+        {
+          "name": "Exit",
+          "bases": [
+            "RuntimeError"
+          ],
+          "lineno": 286,
+          "end_lineno": 296,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "code"
+              ],
+              "lineno": 295,
+              "end_lineno": 296,
+              "has_docstring": false
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_join_param_hints",
+          "args": [
+            "param_hint"
+          ],
+          "lineno": 16,
+          "end_lineno": 22,
+          "has_docstring": false
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/formatting.py",
+      "loc": 301,
+      "classes": [
+        {
+          "name": "HelpFormatter",
+          "bases": [],
+          "lineno": 102,
+          "end_lineno": 280,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "indent_increment",
+                "width",
+                "max_width"
+              ],
+              "lineno": 114,
+              "end_lineno": 131,
+              "has_docstring": false
+            },
+            {
+              "name": "write",
+              "args": [
+                "self",
+                "string"
+              ],
+              "lineno": 133,
+              "end_lineno": 135,
+              "has_docstring": true
+            },
+            {
+              "name": "indent",
+              "args": [
+                "self"
+              ],
+              "lineno": 137,
+              "end_lineno": 139,
+              "has_docstring": true
+            },
+            {
+              "name": "dedent",
+              "args": [
+                "self"
+              ],
+              "lineno": 141,
+              "end_lineno": 143,
+              "has_docstring": true
+            },
+            {
+              "name": "write_usage",
+              "args": [
+                "self",
+                "prog",
+                "args",
+                "prefix"
+              ],
+              "lineno": 145,
+              "end_lineno": 183,
+              "has_docstring": true
+            },
+            {
+              "name": "write_heading",
+              "args": [
+                "self",
+                "heading"
+              ],
+              "lineno": 185,
+              "end_lineno": 187,
+              "has_docstring": true
+            },
+            {
+              "name": "write_paragraph",
+              "args": [
+                "self"
+              ],
+              "lineno": 189,
+              "end_lineno": 192,
+              "has_docstring": true
+            },
+            {
+              "name": "write_text",
+              "args": [
+                "self",
+                "text"
+              ],
+              "lineno": 194,
+              "end_lineno": 208,
+              "has_docstring": true
+            },
+            {
+              "name": "write_dl",
+              "args": [
+                "self",
+                "rows",
+                "col_max",
+                "col_spacing"
+              ],
+              "lineno": 210,
+              "end_lineno": 252,
+              "has_docstring": true
+            },
+            {
+              "name": "section",
+              "args": [
+                "self",
+                "name"
+              ],
+              "lineno": 255,
+              "end_lineno": 267,
+              "has_docstring": true
+            },
+            {
+              "name": "indentation",
+              "args": [
+                "self"
+              ],
+              "lineno": 270,
+              "end_lineno": 276,
+              "has_docstring": true
+            },
+            {
+              "name": "getvalue",
+              "args": [
+                "self"
+              ],
+              "lineno": 278,
+              "end_lineno": 280,
+              "has_docstring": true
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "measure_table",
+          "args": [
+            "rows"
+          ],
+          "lineno": 12,
+          "end_lineno": 19,
+          "has_docstring": false
+        },
+        {
+          "name": "iter_rows",
+          "args": [
+            "rows",
+            "col_count"
+          ],
+          "lineno": 22,
+          "end_lineno": 26,
+          "has_docstring": false
+        },
+        {
+          "name": "wrap_text",
+          "args": [
+            "text",
+            "width",
+            "initial_indent",
+            "subsequent_indent",
+            "preserve_paragraphs"
+          ],
+          "lineno": 29,
+          "end_lineno": 99,
+          "has_docstring": true
+        },
+        {
+          "name": "join_options",
+          "args": [
+            "options"
+          ],
+          "lineno": 283,
+          "end_lineno": 301,
+          "has_docstring": true
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/globals.py",
+      "loc": 67,
+      "classes": [],
+      "functions": [
+        {
+          "name": "get_current_context",
+          "args": [
+            "silent"
+          ],
+          "lineno": 13,
+          "end_lineno": 13,
+          "has_docstring": false
+        },
+        {
+          "name": "get_current_context",
+          "args": [
+            "silent"
+          ],
+          "lineno": 17,
+          "end_lineno": 17,
+          "has_docstring": false
+        },
+        {
+          "name": "get_current_context",
+          "args": [
+            "silent"
+          ],
+          "lineno": 20,
+          "end_lineno": 41,
+          "has_docstring": true
+        },
+        {
+          "name": "push_context",
+          "args": [
+            "ctx"
+          ],
+          "lineno": 44,
+          "end_lineno": 46,
+          "has_docstring": true
+        },
+        {
+          "name": "pop_context",
+          "args": [],
+          "lineno": 49,
+          "end_lineno": 51,
+          "has_docstring": true
+        },
+        {
+          "name": "resolve_color_default",
+          "args": [
+            "color"
+          ],
+          "lineno": 54,
+          "end_lineno": 67,
+          "has_docstring": true
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/parser.py",
+      "loc": 531,
+      "classes": [
+        {
+          "name": "Option",
+          "bases": [],
+          "lineno": 161,
+          "end_lineno": 212,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "obj",
+                "opts",
+                "dest",
+                "action",
+                "nargs",
+                "const"
+              ],
+              "lineno": 162,
+              "end_lineno": 193,
+              "has_docstring": false
+            },
+            {
+              "name": "takes_value",
+              "args": [
+                "self"
+              ],
+              "lineno": 196,
+              "end_lineno": 197,
+              "has_docstring": false
+            },
+            {
+              "name": "process",
+              "args": [
+                "self",
+                "value",
+                "state"
+              ],
+              "lineno": 199,
+              "end_lineno": 212,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "Argument",
+          "bases": [],
+          "lineno": 215,
+          "end_lineno": 244,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "obj",
+                "dest",
+                "nargs"
+              ],
+              "lineno": 216,
+              "end_lineno": 219,
+              "has_docstring": false
+            },
+            {
+              "name": "process",
+              "args": [
+                "self",
+                "value",
+                "state"
+              ],
+              "lineno": 221,
+              "end_lineno": 244,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "ParsingState",
+          "bases": [],
+          "lineno": 247,
+          "end_lineno": 252,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "rargs"
+              ],
+              "lineno": 248,
+              "end_lineno": 252,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "OptionParser",
+          "bases": [],
+          "lineno": 255,
+          "end_lineno": 531,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "ctx"
+              ],
+              "lineno": 269,
+              "end_lineno": 291,
+              "has_docstring": false
+            },
+            {
+              "name": "add_option",
+              "args": [
+                "self",
+                "obj",
+                "opts",
+                "dest",
+                "action",
+                "nargs",
+                "const"
+              ],
+              "lineno": 293,
+              "end_lineno": 316,
+              "has_docstring": true
+            },
+            {
+              "name": "add_argument",
+              "args": [
+                "self",
+                "obj",
+                "dest",
+                "nargs"
+              ],
+              "lineno": 318,
+              "end_lineno": 326,
+              "has_docstring": true
+            },
+            {
+              "name": "parse_args",
+              "args": [
+                "self",
+                "args"
+              ],
+              "lineno": 328,
+              "end_lineno": 344,
+              "has_docstring": true
+            },
+            {
+              "name": "_process_args_for_args",
+              "args": [
+                "self",
+                "state"
+              ],
+              "lineno": 346,
+              "end_lineno": 355,
+              "has_docstring": false
+            },
+            {
+              "name": "_process_args_for_options",
+              "args": [
+                "self",
+                "state"
+              ],
+              "lineno": 357,
+              "end_lineno": 371,
+              "has_docstring": false
+            },
+            {
+              "name": "_match_long_opt",
+              "args": [
+                "self",
+                "opt",
+                "explicit_value",
+                "state"
+              ],
+              "lineno": 393,
+              "end_lineno": 421,
+              "has_docstring": false
+            },
+            {
+              "name": "_match_short_opt",
+              "args": [
+                "self",
+                "arg",
+                "state"
+              ],
+              "lineno": 423,
+              "end_lineno": 461,
+              "has_docstring": false
+            },
+            {
+              "name": "_get_value_from_state",
+              "args": [
+                "self",
+                "option_name",
+                "option",
+                "state"
+              ],
+              "lineno": 463,
+              "end_lineno": 499,
+              "has_docstring": false
+            },
+            {
+              "name": "_process_opts",
+              "args": [
+                "self",
+                "arg",
+                "state"
+              ],
+              "lineno": 501,
+              "end_lineno": 531,
+              "has_docstring": false
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_unpack_args",
+          "args": [
+            "args",
+            "nargs_spec"
+          ],
+          "lineno": 51,
+          "end_lineno": 108,
+          "has_docstring": true
+        },
+        {
+          "name": "split_opt",
+          "args": [
+            "opt"
+          ],
+          "lineno": 111,
+          "end_lineno": 117,
+          "has_docstring": false
+        },
+        {
+          "name": "normalize_opt",
+          "args": [
+            "opt",
+            "ctx"
+          ],
+          "lineno": 120,
+          "end_lineno": 124,
+          "has_docstring": false
+        },
+        {
+          "name": "split_arg_string",
+          "args": [
+            "string"
+          ],
+          "lineno": 127,
+          "end_lineno": 158,
+          "has_docstring": true
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/shell_completion.py",
+      "loc": 603,
+      "classes": [
+        {
+          "name": "CompletionItem",
+          "bases": [],
+          "lineno": 55,
+          "end_lineno": 89,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "value",
+                "type",
+                "help"
+              ],
+              "lineno": 76,
+              "end_lineno": 86,
+              "has_docstring": false
+            },
+            {
+              "name": "__getattr__",
+              "args": [
+                "self",
+                "name"
+              ],
+              "lineno": 88,
+              "end_lineno": 89,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "ShellComplete",
+          "bases": [],
+          "lineno": 192,
+          "end_lineno": 295,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "cli",
+                "ctx_args",
+                "prog_name",
+                "complete_var"
+              ],
+              "lineno": 216,
+              "end_lineno": 226,
+              "has_docstring": false
+            },
+            {
+              "name": "func_name",
+              "args": [
+                "self"
+              ],
+              "lineno": 229,
+              "end_lineno": 234,
+              "has_docstring": true
+            },
+            {
+              "name": "source_vars",
+              "args": [
+                "self"
+              ],
+              "lineno": 236,
+              "end_lineno": 246,
+              "has_docstring": true
+            },
+            {
+              "name": "source",
+              "args": [
+                "self"
+              ],
+              "lineno": 248,
+              "end_lineno": 254,
+              "has_docstring": true
+            },
+            {
+              "name": "get_completion_args",
+              "args": [
+                "self"
+              ],
+              "lineno": 256,
+              "end_lineno": 261,
+              "has_docstring": true
+            },
+            {
+              "name": "get_completions",
+              "args": [
+                "self",
+                "args",
+                "incomplete"
+              ],
+              "lineno": 263,
+              "end_lineno": 275,
+              "has_docstring": true
+            },
+            {
+              "name": "format_completion",
+              "args": [
+                "self",
+                "item"
+              ],
+              "lineno": 277,
+              "end_lineno": 283,
+              "has_docstring": true
+            },
+            {
+              "name": "complete",
+              "args": [
+                "self"
+              ],
+              "lineno": 285,
+              "end_lineno": 295,
+              "has_docstring": true
+            }
+          ]
+        },
+        {
+          "name": "BashComplete",
+          "bases": [
+            "ShellComplete"
+          ],
+          "lineno": 298,
+          "end_lineno": 354,
+          "methods": [
+            {
+              "name": "_check_version",
+              "args": [],
+              "lineno": 305,
+              "end_lineno": 335,
+              "has_docstring": false
+            },
+            {
+              "name": "source",
+              "args": [
+                "self"
+              ],
+              "lineno": 337,
+              "end_lineno": 339,
+              "has_docstring": false
+            },
+            {
+              "name": "get_completion_args",
+              "args": [
+                "self"
+              ],
+              "lineno": 341,
+              "end_lineno": 351,
+              "has_docstring": false
+            },
+            {
+              "name": "format_completion",
+              "args": [
+                "self",
+                "item"
+              ],
+              "lineno": 353,
+              "end_lineno": 354,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "ZshComplete",
+          "bases": [
+            "ShellComplete"
+          ],
+          "lineno": 357,
+          "end_lineno": 376,
+          "methods": [
+            {
+              "name": "get_completion_args",
+              "args": [
+                "self"
+              ],
+              "lineno": 363,
+              "end_lineno": 373,
+              "has_docstring": false
+            },
+            {
+              "name": "format_completion",
+              "args": [
+                "self",
+                "item"
+              ],
+              "lineno": 375,
+              "end_lineno": 376,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "FishComplete",
+          "bases": [
+            "ShellComplete"
+          ],
+          "lineno": 379,
+          "end_lineno": 401,
+          "methods": [
+            {
+              "name": "get_completion_args",
+              "args": [
+                "self"
+              ],
+              "lineno": 385,
+              "end_lineno": 395,
+              "has_docstring": false
+            },
+            {
+              "name": "format_completion",
+              "args": [
+                "self",
+                "item"
+              ],
+              "lineno": 397,
+              "end_lineno": 401,
+              "has_docstring": false
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "shell_complete",
+          "args": [
+            "cli",
+            "ctx_args",
+            "prog_name",
+            "complete_var",
+            "instruction"
+          ],
+          "lineno": 17,
+          "end_lineno": 52,
+          "has_docstring": true
+        },
+        {
+          "name": "add_completion_class",
+          "args": [
+            "cls",
+            "name"
+          ],
+          "lineno": 414,
+          "end_lineno": 431,
+          "has_docstring": true
+        },
+        {
+          "name": "get_completion_class",
+          "args": [
+            "shell"
+          ],
+          "lineno": 434,
+          "end_lineno": 441,
+          "has_docstring": true
+        },
+        {
+          "name": "_is_incomplete_argument",
+          "args": [
+            "ctx",
+            "param"
+          ],
+          "lineno": 444,
+          "end_lineno": 466,
+          "has_docstring": true
+        },
+        {
+          "name": "_start_of_option",
+          "args": [
+            "ctx",
+            "value"
+          ],
+          "lineno": 469,
+          "end_lineno": 475,
+          "has_docstring": true
+        },
+        {
+          "name": "_is_incomplete_option",
+          "args": [
+            "ctx",
+            "args",
+            "param"
+          ],
+          "lineno": 478,
+          "end_lineno": 499,
+          "has_docstring": true
+        },
+        {
+          "name": "_resolve_context",
+          "args": [
+            "cli",
+            "ctx_args",
+            "prog_name",
+            "args"
+          ],
+          "lineno": 502,
+          "end_lineno": 556,
+          "has_docstring": true
+        },
+        {
+          "name": "_resolve_incomplete",
+          "args": [
+            "ctx",
+            "args",
+            "incomplete"
+          ],
+          "lineno": 559,
+          "end_lineno": 603,
+          "has_docstring": true
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/termui.py",
+      "loc": 784,
+      "classes": [],
+      "functions": [
+        {
+          "name": "hidden_prompt_func",
+          "args": [
+            "prompt"
+          ],
+          "lineno": 50,
+          "end_lineno": 53,
+          "has_docstring": false
+        },
+        {
+          "name": "_build_prompt",
+          "args": [
+            "text",
+            "suffix",
+            "show_default",
+            "default",
+            "show_choices",
+            "type"
+          ],
+          "lineno": 56,
+          "end_lineno": 69,
+          "has_docstring": false
+        },
+        {
+          "name": "_format_default",
+          "args": [
+            "default"
+          ],
+          "lineno": 72,
+          "end_lineno": 76,
+          "has_docstring": false
+        },
+        {
+          "name": "prompt",
+          "args": [
+            "text",
+            "default",
+            "hide_input",
+            "confirmation_prompt",
+            "type",
+            "value_proc",
+            "prompt_suffix",
+            "show_default",
+            "err",
+            "show_choices"
+          ],
+          "lineno": 79,
+          "end_lineno": 187,
+          "has_docstring": true
+        },
+        {
+          "name": "confirm",
+          "args": [
+            "text",
+            "default",
+            "abort",
+            "prompt_suffix",
+            "show_default",
+            "err"
+          ],
+          "lineno": 190,
+          "end_lineno": 248,
+          "has_docstring": true
+        },
+        {
+          "name": "echo_via_pager",
+          "args": [
+            "text_or_generator",
+            "color"
+          ],
+          "lineno": 251,
+          "end_lineno": 280,
+          "has_docstring": true
+        },
+        {
+          "name": "progressbar",
+          "args": [
+            "iterable",
+            "length",
+            "label",
+            "show_eta",
+            "show_percent",
+            "show_pos",
+            "item_show_func",
+            "fill_char",
+            "empty_char",
+            "bar_template",
+            "info_sep",
+            "width",
+            "file",
+            "color",
+            "update_min_steps"
+          ],
+          "lineno": 283,
+          "end_lineno": 432,
+          "has_docstring": true
+        },
+        {
+          "name": "clear",
+          "args": [],
+          "lineno": 435,
+          "end_lineno": 446,
+          "has_docstring": true
+        },
+        {
+          "name": "_interpret_color",
+          "args": [
+            "color",
+            "offset"
+          ],
+          "lineno": 449,
+          "end_lineno": 459,
+          "has_docstring": false
+        },
+        {
+          "name": "style",
+          "args": [
+            "text",
+            "fg",
+            "bg",
+            "bold",
+            "dim",
+            "underline",
+            "overline",
+            "italic",
+            "blink",
+            "reverse",
+            "strikethrough",
+            "reset"
+          ],
+          "lineno": 462,
+          "end_lineno": 588,
+          "has_docstring": true
+        },
+        {
+          "name": "unstyle",
+          "args": [
+            "text"
+          ],
+          "lineno": 591,
+          "end_lineno": 600,
+          "has_docstring": true
+        },
+        {
+          "name": "secho",
+          "args": [
+            "message",
+            "file",
+            "nl",
+            "err",
+            "color"
+          ],
+          "lineno": 603,
+          "end_lineno": 634,
+          "has_docstring": true
+        },
+        {
+          "name": "edit",
+          "args": [
+            "text",
+            "editor",
+            "env",
+            "require_save",
+            "extension",
+            "filename"
+          ],
+          "lineno": 637,
+          "end_lineno": 680,
+          "has_docstring": true
+        },
+        {
+          "name": "launch",
+          "args": [
+            "url",
+            "wait",
+            "locate"
+          ],
+          "lineno": 683,
+          "end_lineno": 709,
+          "has_docstring": true
+        },
+        {
+          "name": "getchar",
+          "args": [
+            "echo"
+          ],
+          "lineno": 717,
+          "end_lineno": 744,
+          "has_docstring": true
+        },
+        {
+          "name": "raw_terminal",
+          "args": [],
+          "lineno": 747,
+          "end_lineno": 750,
+          "has_docstring": false
+        },
+        {
+          "name": "pause",
+          "args": [
+            "info",
+            "err"
+          ],
+          "lineno": 753,
+          "end_lineno": 784,
+          "has_docstring": true
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/testing.py",
+      "loc": 483,
+      "classes": [
+        {
+          "name": "EchoingStdin",
+          "bases": [],
+          "lineno": 21,
+          "end_lineno": 52,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "input",
+                "output"
+              ],
+              "lineno": 22,
+              "end_lineno": 25,
+              "has_docstring": false
+            },
+            {
+              "name": "__getattr__",
+              "args": [
+                "self",
+                "x"
+              ],
+              "lineno": 27,
+              "end_lineno": 28,
+              "has_docstring": false
+            },
+            {
+              "name": "_echo",
+              "args": [
+                "self",
+                "rv"
+              ],
+              "lineno": 30,
+              "end_lineno": 34,
+              "has_docstring": false
+            },
+            {
+              "name": "read",
+              "args": [
+                "self",
+                "n"
+              ],
+              "lineno": 36,
+              "end_lineno": 37,
+              "has_docstring": false
+            },
+            {
+              "name": "read1",
+              "args": [
+                "self",
+                "n"
+              ],
+              "lineno": 39,
+              "end_lineno": 40,
+              "has_docstring": false
+            },
+            {
+              "name": "readline",
+              "args": [
+                "self",
+                "n"
+              ],
+              "lineno": 42,
+              "end_lineno": 43,
+              "has_docstring": false
+            },
+            {
+              "name": "readlines",
+              "args": [
+                "self"
+              ],
+              "lineno": 45,
+              "end_lineno": 46,
+              "has_docstring": false
+            },
+            {
+              "name": "__iter__",
+              "args": [
+                "self"
+              ],
+              "lineno": 48,
+              "end_lineno": 49,
+              "has_docstring": false
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 51,
+              "end_lineno": 52,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "_NamedTextIOWrapper",
+          "bases": [
+            "io.TextIOWrapper"
+          ],
+          "lineno": 65,
+          "end_lineno": 79,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "buffer",
+                "name",
+                "mode"
+              ],
+              "lineno": 66,
+              "end_lineno": 71,
+              "has_docstring": false
+            },
+            {
+              "name": "name",
+              "args": [
+                "self"
+              ],
+              "lineno": 74,
+              "end_lineno": 75,
+              "has_docstring": false
+            },
+            {
+              "name": "mode",
+              "args": [
+                "self"
+              ],
+              "lineno": 78,
+              "end_lineno": 79,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "Result",
+          "bases": [],
+          "lineno": 102,
+          "end_lineno": 157,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "runner",
+                "stdout_bytes",
+                "stderr_bytes",
+                "return_value",
+                "exit_code",
+                "exception",
+                "exc_info"
+              ],
+              "lineno": 105,
+              "end_lineno": 132,
+              "has_docstring": false
+            },
+            {
+              "name": "output",
+              "args": [
+                "self"
+              ],
+              "lineno": 135,
+              "end_lineno": 137,
+              "has_docstring": true
+            },
+            {
+              "name": "stdout",
+              "args": [
+                "self"
+              ],
+              "lineno": 140,
+              "end_lineno": 144,
+              "has_docstring": true
+            },
+            {
+              "name": "stderr",
+              "args": [
+                "self"
+              ],
+              "lineno": 147,
+              "end_lineno": 153,
+              "has_docstring": true
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 155,
+              "end_lineno": 157,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "CliRunner",
+          "bases": [],
+          "lineno": 160,
+          "end_lineno": 483,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "charset",
+                "env",
+                "echo_stdin",
+                "mix_stderr"
+              ],
+              "lineno": 179,
+              "end_lineno": 189,
+              "has_docstring": false
+            },
+            {
+              "name": "get_default_prog_name",
+              "args": [
+                "self",
+                "cli"
+              ],
+              "lineno": 191,
+              "end_lineno": 196,
+              "has_docstring": true
+            },
+            {
+              "name": "make_env",
+              "args": [
+                "self",
+                "overrides"
+              ],
+              "lineno": 198,
+              "end_lineno": 205,
+              "has_docstring": true
+            },
+            {
+              "name": "isolation",
+              "args": [
+                "self",
+                "input",
+                "env",
+                "color"
+              ],
+              "lineno": 208,
+              "end_lineno": 351,
+              "has_docstring": true
+            },
+            {
+              "name": "invoke",
+              "args": [
+                "self",
+                "cli",
+                "args",
+                "input",
+                "env",
+                "catch_exceptions",
+                "color"
+              ],
+              "lineno": 353,
+              "end_lineno": 452,
+              "has_docstring": true
+            },
+            {
+              "name": "isolated_filesystem",
+              "args": [
+                "self",
+                "temp_dir"
+              ],
+              "lineno": 455,
+              "end_lineno": 483,
+              "has_docstring": true
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_pause_echo",
+          "args": [
+            "stream"
+          ],
+          "lineno": 56,
+          "end_lineno": 62,
+          "has_docstring": false
+        },
+        {
+          "name": "make_input_stream",
+          "args": [
+            "input",
+            "charset"
+          ],
+          "lineno": 82,
+          "end_lineno": 99,
+          "has_docstring": false
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/types.py",
+      "loc": 1093,
+      "classes": [
+        {
+          "name": "ParamType",
+          "bases": [],
+          "lineno": 24,
+          "end_lineno": 154,
+          "methods": [
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self"
+              ],
+              "lineno": 56,
+              "end_lineno": 75,
+              "has_docstring": true
+            },
+            {
+              "name": "__call__",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 77,
+              "end_lineno": 84,
+              "has_docstring": false
+            },
+            {
+              "name": "get_metavar",
+              "args": [
+                "self",
+                "param"
+              ],
+              "lineno": 86,
+              "end_lineno": 87,
+              "has_docstring": true
+            },
+            {
+              "name": "get_missing_message",
+              "args": [
+                "self",
+                "param"
+              ],
+              "lineno": 89,
+              "end_lineno": 94,
+              "has_docstring": true
+            },
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 96,
+              "end_lineno": 118,
+              "has_docstring": true
+            },
+            {
+              "name": "split_envvar_value",
+              "args": [
+                "self",
+                "rv"
+              ],
+              "lineno": 120,
+              "end_lineno": 128,
+              "has_docstring": true
+            },
+            {
+              "name": "fail",
+              "args": [
+                "self",
+                "message",
+                "param",
+                "ctx"
+              ],
+              "lineno": 130,
+              "end_lineno": 137,
+              "has_docstring": true
+            },
+            {
+              "name": "shell_complete",
+              "args": [
+                "self",
+                "ctx",
+                "param",
+                "incomplete"
+              ],
+              "lineno": 139,
+              "end_lineno": 154,
+              "has_docstring": true
+            }
+          ]
+        },
+        {
+          "name": "CompositeParamType",
+          "bases": [
+            "ParamType"
+          ],
+          "lineno": 157,
+          "end_lineno": 162,
+          "methods": [
+            {
+              "name": "arity",
+              "args": [
+                "self"
+              ],
+              "lineno": 161,
+              "end_lineno": 162,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "FuncParamType",
+          "bases": [
+            "ParamType"
+          ],
+          "lineno": 165,
+          "end_lineno": 186,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "func"
+              ],
+              "lineno": 166,
+              "end_lineno": 168,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self"
+              ],
+              "lineno": 170,
+              "end_lineno": 173,
+              "has_docstring": false
+            },
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 175,
+              "end_lineno": 186,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "UnprocessedParamType",
+          "bases": [
+            "ParamType"
+          ],
+          "lineno": 189,
+          "end_lineno": 198,
+          "methods": [
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 192,
+              "end_lineno": 195,
+              "has_docstring": false
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 197,
+              "end_lineno": 198,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "StringParamType",
+          "bases": [
+            "ParamType"
+          ],
+          "lineno": 201,
+          "end_lineno": 224,
+          "methods": [
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 204,
+              "end_lineno": 221,
+              "has_docstring": false
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 223,
+              "end_lineno": 224,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "Choice",
+          "bases": [
+            "ParamType"
+          ],
+          "lineno": 227,
+          "end_lineno": 331,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "choices",
+                "case_sensitive"
+              ],
+              "lineno": 246,
+              "end_lineno": 248,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self"
+              ],
+              "lineno": 250,
+              "end_lineno": 254,
+              "has_docstring": false
+            },
+            {
+              "name": "get_metavar",
+              "args": [
+                "self",
+                "param"
+              ],
+              "lineno": 256,
+              "end_lineno": 264,
+              "has_docstring": false
+            },
+            {
+              "name": "get_missing_message",
+              "args": [
+                "self",
+                "param"
+              ],
+              "lineno": 266,
+              "end_lineno": 267,
+              "has_docstring": false
+            },
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 269,
+              "end_lineno": 305,
+              "has_docstring": false
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 307,
+              "end_lineno": 308,
+              "has_docstring": false
+            },
+            {
+              "name": "shell_complete",
+              "args": [
+                "self",
+                "ctx",
+                "param",
+                "incomplete"
+              ],
+              "lineno": 310,
+              "end_lineno": 331,
+              "has_docstring": true
+            }
+          ]
+        },
+        {
+          "name": "DateTime",
+          "bases": [
+            "ParamType"
+          ],
+          "lineno": 334,
+          "end_lineno": 402,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "formats"
+              ],
+              "lineno": 357,
+              "end_lineno": 362,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self"
+              ],
+              "lineno": 364,
+              "end_lineno": 367,
+              "has_docstring": false
+            },
+            {
+              "name": "get_metavar",
+              "args": [
+                "self",
+                "param"
+              ],
+              "lineno": 369,
+              "end_lineno": 370,
+              "has_docstring": false
+            },
+            {
+              "name": "_try_to_convert_date",
+              "args": [
+                "self",
+                "value",
+                "format"
+              ],
+              "lineno": 372,
+              "end_lineno": 376,
+              "has_docstring": false
+            },
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 378,
+              "end_lineno": 399,
+              "has_docstring": false
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 401,
+              "end_lineno": 402,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "_NumberParamTypeBase",
+          "bases": [
+            "ParamType"
+          ],
+          "lineno": 405,
+          "end_lineno": 420,
+          "methods": [
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 408,
+              "end_lineno": 420,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "_NumberRangeBase",
+          "bases": [
+            "_NumberParamTypeBase"
+          ],
+          "lineno": 423,
+          "end_lineno": 506,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "min",
+                "max",
+                "min_open",
+                "max_open",
+                "clamp"
+              ],
+              "lineno": 424,
+              "end_lineno": 436,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self"
+              ],
+              "lineno": 438,
+              "end_lineno": 447,
+              "has_docstring": false
+            },
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 449,
+              "end_lineno": 478,
+              "has_docstring": false
+            },
+            {
+              "name": "_clamp",
+              "args": [
+                "self",
+                "bound",
+                "dir",
+                "open"
+              ],
+              "lineno": 480,
+              "end_lineno": 488,
+              "has_docstring": true
+            },
+            {
+              "name": "_describe_range",
+              "args": [
+                "self"
+              ],
+              "lineno": 490,
+              "end_lineno": 502,
+              "has_docstring": true
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 504,
+              "end_lineno": 506,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "IntParamType",
+          "bases": [
+            "_NumberParamTypeBase"
+          ],
+          "lineno": 509,
+          "end_lineno": 514,
+          "methods": [
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 513,
+              "end_lineno": 514,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "IntRange",
+          "bases": [
+            "_NumberRangeBase",
+            "IntParamType"
+          ],
+          "lineno": 517,
+          "end_lineno": 540,
+          "methods": [
+            {
+              "name": "_clamp",
+              "args": [
+                "self",
+                "bound",
+                "dir",
+                "open"
+              ],
+              "lineno": 534,
+              "end_lineno": 540,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "FloatParamType",
+          "bases": [
+            "_NumberParamTypeBase"
+          ],
+          "lineno": 543,
+          "end_lineno": 548,
+          "methods": [
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 547,
+              "end_lineno": 548,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "FloatRange",
+          "bases": [
+            "_NumberRangeBase",
+            "FloatParamType"
+          ],
+          "lineno": 551,
+          "end_lineno": 591,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "min",
+                "max",
+                "min_open",
+                "max_open",
+                "clamp"
+              ],
+              "lineno": 569,
+              "end_lineno": 582,
+              "has_docstring": false
+            },
+            {
+              "name": "_clamp",
+              "args": [
+                "self",
+                "bound",
+                "dir",
+                "open"
+              ],
+              "lineno": 584,
+              "end_lineno": 591,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "BoolParamType",
+          "bases": [
+            "ParamType"
+          ],
+          "lineno": 594,
+          "end_lineno": 616,
+          "methods": [
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 597,
+              "end_lineno": 613,
+              "has_docstring": false
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 615,
+              "end_lineno": 616,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "UUIDParameterType",
+          "bases": [
+            "ParamType"
+          ],
+          "lineno": 619,
+          "end_lineno": 640,
+          "methods": [
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 622,
+              "end_lineno": 637,
+              "has_docstring": false
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 639,
+              "end_lineno": 640,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "File",
+          "bases": [
+            "ParamType"
+          ],
+          "lineno": 643,
+          "end_lineno": 761,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "mode",
+                "encoding",
+                "errors",
+                "lazy",
+                "atomic"
+              ],
+              "lineno": 676,
+              "end_lineno": 688,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self"
+              ],
+              "lineno": 690,
+              "end_lineno": 693,
+              "has_docstring": false
+            },
+            {
+              "name": "resolve_lazy_flag",
+              "args": [
+                "self",
+                "value"
+              ],
+              "lineno": 695,
+              "end_lineno": 702,
+              "has_docstring": false
+            },
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 704,
+              "end_lineno": 745,
+              "has_docstring": false
+            },
+            {
+              "name": "shell_complete",
+              "args": [
+                "self",
+                "ctx",
+                "param",
+                "incomplete"
+              ],
+              "lineno": 747,
+              "end_lineno": 761,
+              "has_docstring": true
+            }
+          ]
+        },
+        {
+          "name": "Path",
+          "bases": [
+            "ParamType"
+          ],
+          "lineno": 768,
+          "end_lineno": 950,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "exists",
+                "file_okay",
+                "dir_okay",
+                "writable",
+                "readable",
+                "resolve_path",
+                "allow_dash",
+                "path_type",
+                "executable"
+              ],
+              "lineno": 803,
+              "end_lineno": 830,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self"
+              ],
+              "lineno": 832,
+              "end_lineno": 842,
+              "has_docstring": false
+            },
+            {
+              "name": "coerce_path_result",
+              "args": [
+                "self",
+                "value"
+              ],
+              "lineno": 844,
+              "end_lineno": 855,
+              "has_docstring": false
+            },
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 857,
+              "end_lineno": 932,
+              "has_docstring": false
+            },
+            {
+              "name": "shell_complete",
+              "args": [
+                "self",
+                "ctx",
+                "param",
+                "incomplete"
+              ],
+              "lineno": 934,
+              "end_lineno": 950,
+              "has_docstring": true
+            }
+          ]
+        },
+        {
+          "name": "Tuple",
+          "bases": [
+            "CompositeParamType"
+          ],
+          "lineno": 953,
+          "end_lineno": 1000,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "types"
+              ],
+              "lineno": 967,
+              "end_lineno": 968,
+              "has_docstring": false
+            },
+            {
+              "name": "to_info_dict",
+              "args": [
+                "self"
+              ],
+              "lineno": 970,
+              "end_lineno": 973,
+              "has_docstring": false
+            },
+            {
+              "name": "name",
+              "args": [
+                "self"
+              ],
+              "lineno": 976,
+              "end_lineno": 977,
+              "has_docstring": false
+            },
+            {
+              "name": "arity",
+              "args": [
+                "self"
+              ],
+              "lineno": 980,
+              "end_lineno": 981,
+              "has_docstring": false
+            },
+            {
+              "name": "convert",
+              "args": [
+                "self",
+                "value",
+                "param",
+                "ctx"
+              ],
+              "lineno": 983,
+              "end_lineno": 1000,
+              "has_docstring": false
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_is_file_like",
+          "args": [
+            "value"
+          ],
+          "lineno": 764,
+          "end_lineno": 765,
+          "has_docstring": false
+        },
+        {
+          "name": "convert_type",
+          "args": [
+            "ty",
+            "default"
+          ],
+          "lineno": 1003,
+          "end_lineno": 1060,
+          "has_docstring": true
+        }
+      ]
+    },
+    {
+      "rel_path": "src/click/utils.py",
+      "loc": 624,
+      "classes": [
+        {
+          "name": "LazyFile",
+          "bases": [],
+          "lineno": 106,
+          "end_lineno": 191,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "filename",
+                "mode",
+                "encoding",
+                "errors",
+                "atomic"
+              ],
+              "lineno": 113,
+              "end_lineno": 138,
+              "has_docstring": false
+            },
+            {
+              "name": "__getattr__",
+              "args": [
+                "self",
+                "name"
+              ],
+              "lineno": 140,
+              "end_lineno": 141,
+              "has_docstring": false
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 143,
+              "end_lineno": 146,
+              "has_docstring": false
+            },
+            {
+              "name": "open",
+              "args": [
+                "self"
+              ],
+              "lineno": 148,
+              "end_lineno": 164,
+              "has_docstring": true
+            },
+            {
+              "name": "close",
+              "args": [
+                "self"
+              ],
+              "lineno": 166,
+              "end_lineno": 169,
+              "has_docstring": true
+            },
+            {
+              "name": "close_intelligently",
+              "args": [
+                "self"
+              ],
+              "lineno": 171,
+              "end_lineno": 176,
+              "has_docstring": true
+            },
+            {
+              "name": "__enter__",
+              "args": [
+                "self"
+              ],
+              "lineno": 178,
+              "end_lineno": 179,
+              "has_docstring": false
+            },
+            {
+              "name": "__exit__",
+              "args": [
+                "self",
+                "exc_type",
+                "exc_value",
+                "tb"
+              ],
+              "lineno": 181,
+              "end_lineno": 187,
+              "has_docstring": false
+            },
+            {
+              "name": "__iter__",
+              "args": [
+                "self"
+              ],
+              "lineno": 189,
+              "end_lineno": 191,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "KeepOpenFile",
+          "bases": [],
+          "lineno": 194,
+          "end_lineno": 216,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "file"
+              ],
+              "lineno": 195,
+              "end_lineno": 196,
+              "has_docstring": false
+            },
+            {
+              "name": "__getattr__",
+              "args": [
+                "self",
+                "name"
+              ],
+              "lineno": 198,
+              "end_lineno": 199,
+              "has_docstring": false
+            },
+            {
+              "name": "__enter__",
+              "args": [
+                "self"
+              ],
+              "lineno": 201,
+              "end_lineno": 202,
+              "has_docstring": false
+            },
+            {
+              "name": "__exit__",
+              "args": [
+                "self",
+                "exc_type",
+                "exc_value",
+                "tb"
+              ],
+              "lineno": 204,
+              "end_lineno": 210,
+              "has_docstring": false
+            },
+            {
+              "name": "__repr__",
+              "args": [
+                "self"
+              ],
+              "lineno": 212,
+              "end_lineno": 213,
+              "has_docstring": false
+            },
+            {
+              "name": "__iter__",
+              "args": [
+                "self"
+              ],
+              "lineno": 215,
+              "end_lineno": 216,
+              "has_docstring": false
+            }
+          ]
+        },
+        {
+          "name": "PacifyFlushWrapper",
+          "bases": [],
+          "lineno": 495,
+          "end_lineno": 517,
+          "methods": [
+            {
+              "name": "__init__",
+              "args": [
+                "self",
+                "wrapped"
+              ],
+              "lineno": 504,
+              "end_lineno": 505,
+              "has_docstring": false
+            },
+            {
+              "name": "flush",
+              "args": [
+                "self"
+              ],
+              "lineno": 507,
+              "end_lineno": 514,
+              "has_docstring": false
+            },
+            {
+              "name": "__getattr__",
+              "args": [
+                "self",
+                "attr"
+              ],
+              "lineno": 516,
+              "end_lineno": 517,
+              "has_docstring": false
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_posixify",
+          "args": [
+            "name"
+          ],
+          "lineno": 29,
+          "end_lineno": 30,
+          "has_docstring": false
+        },
+        {
+          "name": "safecall",
+          "args": [
+            "func"
+          ],
+          "lineno": 33,
+          "end_lineno": 43,
+          "has_docstring": true
+        },
+        {
+          "name": "make_str",
+          "args": [
+            "value"
+          ],
+          "lineno": 46,
+          "end_lineno": 53,
+          "has_docstring": true
+        },
+        {
+          "name": "make_default_short_help",
+          "args": [
+            "help",
+            "max_length"
+          ],
+          "lineno": 56,
+          "end_lineno": 103,
+          "has_docstring": true
+        },
+        {
+          "name": "echo",
+          "args": [
+            "message",
+            "file",
+            "nl",
+            "err",
+            "color"
+          ],
+          "lineno": 219,
+          "end_lineno": 319,
+          "has_docstring": true
+        },
+        {
+          "name": "get_binary_stream",
+          "args": [
+            "name"
+          ],
+          "lineno": 322,
+          "end_lineno": 331,
+          "has_docstring": true
+        },
+        {
+          "name": "get_text_stream",
+          "args": [
+            "name",
+            "encoding",
+            "errors"
+          ],
+          "lineno": 334,
+          "end_lineno": 352,
+          "has_docstring": true
+        },
+        {
+          "name": "open_file",
+          "args": [
+            "filename",
+            "mode",
+            "encoding",
+            "errors",
+            "lazy",
+            "atomic"
+          ],
+          "lineno": 355,
+          "end_lineno": 401,
+          "has_docstring": true
+        },
+        {
+          "name": "format_filename",
+          "args": [
+            "filename",
+            "shorten"
+          ],
+          "lineno": 404,
+          "end_lineno": 443,
+          "has_docstring": true
+        },
+        {
+          "name": "get_app_dir",
+          "args": [
+            "app_name",
+            "roaming",
+            "force_posix"
+          ],
+          "lineno": 446,
+          "end_lineno": 492,
+          "has_docstring": true
+        },
+        {
+          "name": "_detect_program_name",
+          "args": [
+            "path",
+            "_main"
+          ],
+          "lineno": 520,
+          "end_lineno": 572,
+          "has_docstring": true
+        },
+        {
+          "name": "_expand_args",
+          "args": [
+            "args",
+            "user",
+            "env",
+            "glob_recursive"
+          ],
+          "lineno": 575,
+          "end_lineno": 624,
+          "has_docstring": true
+        }
+      ]
+    }
+  ],
+  "test_files": [
+    "tests/test_arguments.py",
+    "tests/test_basic.py",
+    "tests/test_chain.py",
+    "tests/test_command_decorators.py",
+    "tests/test_commands.py",
+    "tests/test_compat.py",
+    "tests/test_context.py",
+    "tests/test_custom_classes.py",
+    "tests/test_defaults.py",
+    "tests/test_formatting.py",
+    "tests/test_imports.py",
+    "tests/test_info_dict.py",
+    "tests/test_normalization.py",
+    "tests/test_options.py",
+    "tests/test_parser.py",
+    "tests/test_shell_completion.py",
+    "tests/test_termui.py",
+    "tests/test_testing.py",
+    "tests/test_types.py",
+    "tests/test_utils.py"
+  ]
+}

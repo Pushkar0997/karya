@@ -1,0 +1,4 @@
+[
+  "tests/test_testing.py",
+  "tests/test_basic.py"
+]

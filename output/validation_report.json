@@ -1,0 +1,162 @@
+{
+  "repo_slug": "pallets/click",
+  "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "tasks": [
+    {
+      "task_id": "click-env-prefix-cascade",
+      "title": "Cascading Environment Variable Prefixes & Custom Separator",
+      "subsystem": "Context & Option Envvar Resolution",
+      "nop": {
+        "mode": "nop",
+        "regression_passed": true,
+        "feature_passed": 0,
+        "feature_total": 5,
+        "reward": 0.0,
+        "error": null
+      },
+      "oracle": {
+        "mode": "oracle",
+        "regression_passed": true,
+        "feature_passed": 5,
+        "feature_total": 5,
+        "reward": 1.0,
+        "error": null
+      },
+      "mutant": {
+        "mode": "mutant",
+        "regression_passed": true,
+        "feature_passed": 3,
+        "feature_total": 5,
+        "reward": 0.6,
+        "error": null
+      },
+      "mutant_description": "Only checks first prefix in envvar_fallback_prefixes instead of cascading.",
+      "valid": true
+    },
+    {
+      "task_id": "click-group-command-aliases",
+      "title": "First-Class Command Aliases on Group & Command",
+      "subsystem": "Group Command Routing & Help",
+      "nop": {
+        "mode": "nop",
+        "regression_passed": true,
+        "feature_passed": 0,
+        "feature_total": 4,
+        "reward": 0.0,
+        "error": null
+      },
+      "oracle": {
+        "mode": "oracle",
+        "regression_passed": true,
+        "feature_passed": 4,
+        "feature_total": 4,
+        "reward": 1.0,
+        "error": null
+      },
+      "mutant": {
+        "mode": "mutant",
+        "regression_passed": true,
+        "feature_passed": 3,
+        "feature_total": 4,
+        "reward": 0.75,
+        "error": null
+      },
+      "mutant_description": "Skips duplicate-alias collision check, silently overwriting existing alias.",
+      "valid": true
+    },
+    {
+      "task_id": "click-option-mutually-exclusive",
+      "title": "Declarative Mutually Exclusive Options",
+      "subsystem": "Option Constraint Validation",
+      "nop": {
+        "mode": "nop",
+        "regression_passed": true,
+        "feature_passed": 0,
+        "feature_total": 4,
+        "reward": 0.0,
+        "error": null
+      },
+      "oracle": {
+        "mode": "oracle",
+        "regression_passed": true,
+        "feature_passed": 4,
+        "feature_total": 4,
+        "reward": 1.0,
+        "error": null
+      },
+      "mutant": {
+        "mode": "mutant",
+        "regression_passed": true,
+        "feature_passed": 3,
+        "feature_total": 4,
+        "reward": 0.75,
+        "error": null
+      },
+      "mutant_description": "Treats ParameterSource.DEFAULT as active, causing false-positive UsageErrors when defaults exist.",
+      "valid": true
+    },
+    {
+      "task_id": "click-json-help-formatter",
+      "title": "Machine-Readable JSON Help Schema Introspection",
+      "subsystem": "Help Formatting & Schema Introspection",
+      "nop": {
+        "mode": "nop",
+        "regression_passed": true,
+        "feature_passed": 0,
+        "feature_total": 2,
+        "reward": 0.0,
+        "error": null
+      },
+      "oracle": {
+        "mode": "oracle",
+        "regression_passed": true,
+        "feature_passed": 2,
+        "feature_total": 2,
+        "reward": 1.0,
+        "error": null
+      },
+      "mutant": {
+        "mode": "mutant",
+        "regression_passed": true,
+        "feature_passed": 1,
+        "feature_total": 2,
+        "reward": 0.5,
+        "error": null
+      },
+      "mutant_description": "Does not recurse into subcommands for MultiCommand/Group, returning shallow stubs.",
+      "valid": true
+    },
+    {
+      "task_id": "click-result-structured-metrics",
+      "title": "Structured Execution Telemetry & Assertions on CliRunner Result",
+      "subsystem": "Testing & Observability",
+      "nop": {
+        "mode": "nop",
+        "regression_passed": true,
+        "feature_passed": 0,
+        "feature_total": 3,
+        "reward": 0.0,
+        "error": null
+      },
+      "oracle": {
+        "mode": "oracle",
+        "regression_passed": true,
+        "feature_passed": 3,
+        "feature_total": 3,
+        "reward": 1.0,
+        "error": null
+      },
+      "mutant": {
+        "mode": "mutant",
+        "regression_passed": true,
+        "feature_passed": 2,
+        "feature_total": 3,
+        "reward": 0.6667,
+        "error": null
+      },
+      "mutant_description": "Disables exit_code/exception check in Result.assert_success().",
+      "valid": true
+    }
+  ],
+  "all_valid": true
+}

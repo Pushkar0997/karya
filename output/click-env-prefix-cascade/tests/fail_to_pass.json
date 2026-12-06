@@ -1,0 +1,7 @@
+[
+  "tests/test_feature_env_cascade.py::test_fallback_prefix_cascade_priority",
+  "tests/test_feature_env_cascade.py::test_custom_separator_and_empty_error",
+  "tests/test_feature_env_cascade.py::test_explicit_envvar_overrides_cascade",
+  "tests/test_feature_env_cascade.py::test_allow_from_autoenv_false_blocks_fallbacks",
+  "tests/test_feature_env_cascade.py::test_context_info_dict_and_subcommand_inheritance"
+]
