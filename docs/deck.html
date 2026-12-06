@@ -2,12 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>karya — Innodata AI Hackathon 2026 Solution Deck</title>
+  <title>karya — Innodata AI Hackathon 2026 Solution Deck (Team Vimarsha)</title>
   <style>
-    @page {
-      size: 13.333in 7.5in;
-      margin: 0;
-    }
+    @page { size: 13.333in 7.5in; margin: 0; }
     :root {
       --bg: #f6f4ef;
       --surface: #ffffff;
@@ -28,13 +25,12 @@
     .slide {
       width: 13.333in;
       height: 7.5in;
-      padding: 0.65in 0.8in;
+      padding: 0.55in 0.75in;
       background: var(--bg);
       page-break-after: always;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      position: relative;
     }
     .slide:last-child { page-break-after: auto; }
     .topbar {
@@ -44,7 +40,7 @@
       font-size: 13px;
       color: var(--muted);
       border-bottom: 1px solid var(--border);
-      padding-bottom: 10px;
+      padding-bottom: 8px;
     }
     .tag {
       background: #e6f4f1;
@@ -56,52 +52,19 @@
       letter-spacing: 0.04em;
       text-transform: uppercase;
     }
-    h1 {
-      font-size: 48px;
-      line-height: 1.1;
-      margin: 0 0 18px 0;
-      letter-spacing: -0.025em;
-    }
-    h2 {
-      font-size: 32px;
-      line-height: 1.15;
-      margin: 0 0 16px 0;
-      letter-spacing: -0.02em;
-    }
-    .lead {
-      font-size: 20px;
-      color: var(--muted);
-      max-width: 960px;
-      line-height: 1.45;
-      margin: 0 0 28px 0;
-    }
-    .cols-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-    }
-    .cols-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
+    h1 { font-size: 46px; line-height: 1.1; margin: 0 0 14px 0; letter-spacing: -0.025em; }
+    h2 { font-size: 30px; line-height: 1.15; margin: 0 0 14px 0; letter-spacing: -0.02em; }
+    .lead { font-size: 19px; color: var(--muted); max-width: 980px; line-height: 1.45; margin: 0 0 22px 0; }
+    .cols-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .cols-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 22px 24px;
+      padding: 20px 22px;
     }
-    .card h3 {
-      margin: 0 0 10px 0;
-      font-size: 18px;
-      color: var(--accent);
-    }
-    .card p, .card li {
-      font-size: 15px;
-      line-height: 1.5;
-      color: var(--ink);
-      margin: 0 0 8px 0;
-    }
+    .card h3 { margin: 0 0 10px 0; font-size: 17px; color: var(--accent); }
+    .card p, .card li { font-size: 14.5px; line-height: 1.5; margin: 0 0 7px 0; }
     ul { padding-left: 18px; margin: 0; }
     table {
       width: 100%;
@@ -111,282 +74,382 @@
       border-radius: 8px;
       overflow: hidden;
     }
-    th, td {
-      text-align: left;
-      padding: 12px 14px;
-      border-bottom: 1px solid var(--border);
-      font-size: 14px;
-    }
+    th, td { text-align: left; padding: 10px 13px; border-bottom: 1px solid var(--border); font-size: 13.5px; }
     th { background: #ebe6dc; font-weight: 700; }
-    code {
-      font-family: Consolas, "Courier New", monospace;
-      background: #efece4;
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-size: 13px;
+    code { font-family: Consolas, monospace; background: #efece4; padding: 2px 5px; border-radius: 4px; font-size: 12.5px; }
+    pre.term {
+      background: #1c1917; color: #f6f4ef; padding: 18px 20px; border-radius: 10px;
+      font-family: Consolas, monospace; font-size: 12.8px; line-height: 1.5; margin: 0; white-space: pre-wrap;
     }
     .num { font-family: Consolas, monospace; font-weight: 700; }
     .ok { color: var(--pass); font-weight: 700; }
-    .kpi {
-      font-size: 36px;
-      font-weight: 800;
-      color: var(--ink);
-      margin-bottom: 4px;
-    }
+    .kpi { font-size: 32px; font-weight: 800; color: var(--ink); margin-bottom: 4px; }
     .footer {
-      display: flex;
-      justify-content: space-between;
-      font-size: 12px;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-      padding-top: 10px;
+      display: flex; justify-content: space-between; font-size: 12px; color: var(--muted);
+      border-top: 1px solid var(--border); padding-top: 8px;
     }
   </style>
 </head>
 <body>
 
-<!-- Slide 1: Title -->
+<!-- Slide 1: Cover (Template Slide 1) -->
 <section class="slide">
   <div class="topbar">
-    <span class="tag">Innodata AI Hackathon 2026 · Track 1: Coding Task Factory</span>
-    <span>Team Vimarsha · Pushkar Kumar</span>
+    <span class="tag">Innodata AI Hackathon 2026 · Official Solution Deck</span>
+    <span>Harbor v0.25.x · pallets/click</span>
   </div>
   <div>
-    <h1>karya</h1>
+    <h1>karya — Coding Task Factory</h1>
     <p class="lead">
-      An AST-guided, execution-verified <strong>Harbor v0.25.x Coding Task Factory</strong> that transforms pinned open-source repositories into repeatable, mutation-tested feature-development benchmarks.
+      AST-guided, execution-verified pipeline that converts pinned software repositories into containerized <strong>Harbor v0.25.x</strong> feature-development benchmarks.
     </p>
     <div class="cols-3">
       <div class="card">
+        <h3>Team Name</h3>
+        <div class="kpi" style="font-size:24px;">Vimarsha</div>
+      </div>
+      <div class="card">
+        <h3>Problem Statement</h3>
+        <div class="kpi" style="font-size:20px;">Track 1: Coding Task Factory</div>
+      </div>
+      <div class="card">
+        <h3>Team Leader Name</h3>
+        <div class="kpi" style="font-size:24px;">Pushkar Kumar</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>GitHub: https://github.com/Pushkar0997/karya</span>
+    <span>Target Repo: pallets/click @ 934813e4d421071a1b3db3973c02fe2721359a6e (v8.1.8)</span>
+  </div>
+</section>
+
+<!-- Slide 2: Brief about the Idea (Template Slide 2) -->
+<section class="slide">
+  <div class="topbar">
+    <span class="tag">Brief About the Idea</span>
+    <span>Team Vimarsha · Slide 2 / 9</span>
+  </div>
+  <div>
+    <h2>Brief About the Idea</h2>
+    <div class="card" style="margin-bottom:20px;">
+      <p style="font-size:17px;">
+        <strong>karya</strong> is an automated task-factory pipeline that reads a pinned target codebase (<code>pallets/click</code> v8.1.8) via Python AST, synthesizes <strong>5 substantively distinct feature-development task packages</strong> conforming to <strong>Harbor v0.25.x</strong>, and gates every package through isolated <code>nop</code>, <code>oracle</code>, and <strong>mutation testing</strong> before export.
+      </p>
+    </div>
+    <div class="cols-3">
+      <div class="card">
         <div class="kpi">5 / 5</div>
-        <p>Substantively distinct feature tasks on <code>pallets/click</code></p>
+        <p>Verified non-bugfix feature tasks across 5 distinct Click subsystems.</p>
       </div>
       <div class="card">
         <div class="kpi">0.0 → 1.0</div>
-        <p>Verified <code>nop</code> (0.00) &amp; <code>oracle</code> (1.00) Harbor rewards</p>
+        <p>Strict <code>nop</code> (0.00) and <code>oracle</code> (1.00) Harbor reward separation.</p>
       </div>
       <div class="card">
         <div class="kpi">100%</div>
-        <p>Mutant-kill rate proving test suites catch broken code</p>
+        <p>Mutation-kill rate proving feature tests catch broken implementations.</p>
       </div>
     </div>
   </div>
   <div class="footer">
-    <span>Repo: https://github.com/Pushkar0997/karya</span>
-    <span>Target: pallets/click @ 934813e4d421071a1b3db3973c02fe2721359a6e (v8.1.8)</span>
+    <span>karya · Coding Task Factory</span>
+    <span>Team Vimarsha</span>
   </div>
 </section>
 
-<!-- Slide 2: Problem & Sellable Value -->
+<!-- Slide 3: Opportunity & USP (Template Slide 3) -->
 <section class="slide">
   <div class="topbar">
-    <span class="tag">01 · Problem &amp; Commercial Value</span>
-    <span>karya · Team Vimarsha</span>
+    <span class="tag">Opportunity &amp; USP</span>
+    <span>Team Vimarsha · Slide 3 / 9</span>
   </div>
   <div>
-    <h2>Why Coding Benchmark Factories Fail—and How karya Solves It</h2>
-    <div class="cols-2">
+    <h2>How It Differs, Solves the Problem &amp; Core USP</h2>
+    <div class="cols-3">
       <div class="card">
-        <h3>The Industry Bottleneck</h3>
-        <ul>
-          <li><strong>Unverified LLM tasks:</strong> Prompt-only generators hallucinate patches that don't apply, break existing tests, or leak solutions into <code>instruction.md</code>.</li>
-          <li><strong>Weak test suites:</strong> Tasks often pass trivially broken implementations because tests are never mutation-checked.</li>
-          <li><strong>Environment drift:</strong> Unpinned commits and missing Docker/Harbor contracts cause <code>null</code> evaluation rewards.</li>
-        </ul>
+        <h3>How Different From Existing Ideas?</h3>
+        <p>Prompt-only LLM task generators often hallucinate patches that fail to apply, break existing tests, or leak solutions into <code>instruction.md</code>. <strong>karya</strong> grounds every task in real AST symbol surfaces and isolated <code>git worktree</code> execution.</p>
       </div>
       <div class="card">
-        <h3>The Sellable Product (B2B Eval Engine)</h3>
+        <h3>How It Solves the Problem</h3>
+        <p>Generates self-contained Harbor v0.25.x packages (<code>task.toml</code>, <code>instruction.md</code>, <code>Dockerfile</code>, <code>solve.sh</code>, <code>test.sh</code>, <code>fail_to_pass.json</code>, <code>pass_to_pass.json</code>) pinned to commit <code>934813e4</code> with zero upstream leakage.</p>
+      </div>
+      <div class="card">
+        <h3>USP of Proposed Solution</h3>
         <ul>
-          <li><strong>Zero-leakage contract:</strong> Strict separation of <code>instruction.md</code>, <code>solution/solve.sh</code>, and hidden <code>tests/</code>.</li>
-          <li><strong>Automated 3-pass gate:</strong> Every generated package must pass <code>nop=0.0</code>, <code>oracle=1.0</code>, and <code>mutant&lt;1.0</code> before export.</li>
-          <li><strong>CI-native Harbor v0.25.x:</strong> Ships ready-to-sell benchmark packs for AI labs, eval vendors, and internal engineering teams.</li>
+          <li><strong>3-Pass Gate:</strong> Rejects any task unless <code>nop=0.0</code>, <code>oracle=1.0</code>, and <code>mutant&lt;1.0</code>.</li>
+          <li><strong>Zero-Cost Deterministic Mode:</strong> Runs offline without paid API keys, with Docker CI verification via GitHub Actions.</li>
         </ul>
       </div>
     </div>
   </div>
   <div class="footer">
-    <span>2 / 6</span>
-    <span>karya — Coding Task Factory</span>
+    <span>karya · Coding Task Factory</span>
+    <span>Team Vimarsha</span>
   </div>
 </section>
 
-<!-- Slide 3: Architecture -->
+<!-- Slide 4: List of Features Offered (Template Slide 4) -->
 <section class="slide">
   <div class="topbar">
-    <span class="tag">02 · Pipeline Architecture &amp; Repeatability (25%)</span>
-    <span>karya · Team Vimarsha</span>
+    <span class="tag">Features Offered &amp; Task Variation</span>
+    <span>Team Vimarsha · Slide 4 / 9</span>
   </div>
   <div>
-    <h2>End-to-End Deterministic Pipeline</h2>
-    <div class="cols-2">
-      <div class="card">
-        <h3>1. AST &amp; Git Baseline Analyzer</h3>
-        <p><code>karya.analyzer</code> parses every module in <code>src/click/</code> via Python's <code>ast</code>, verifies the 40-char <code>base_commit</code> SHA, and confirms target classes &amp; regression test files exist before generation.</p>
-        <h3 style="margin-top:16px;">2. Harbor v0.25.x Package Emitter</h3>
-        <p><code>karya.harbor_emitter</code> applies edits in an isolated <code>git worktree</code>, extracts clean LF-normalized unified diffs, and emits <code>task.toml</code>, <code>instruction.md</code>, <code>environment/Dockerfile</code>, <code>solution/solve.sh</code>, and <code>tests/test.sh</code>.</p>
-      </div>
-      <div class="card">
-        <h3>3. 3-Pass Isolated Validator</h3>
-        <ul>
-          <li><strong>Baseline (<code>nop</code>):</strong> Untouched <code>8.1.8</code> commit → regression passes, feature fails → <code>reward = 0.00</code>.</li>
-          <li><strong>Reference (<code>oracle</code>):</strong> Applies <code>solve.sh</code> → regression + feature pass → <code>reward = 1.00</code>.</li>
-          <li><strong>Mutation Testing:</strong> Injects realistic bugs (e.g., skipping alias collision or treating defaults as active) → <code>reward &lt; 1.00</code>.</li>
-        </ul>
-        <h3 style="margin-top:16px;">4. GitHub Actions Docker CI</h3>
-        <p>Runs <code>harbor==0.25.*</code> <code>nop</code> &amp; <code>oracle</code> inside real Linux Docker containers on every push.</p>
-      </div>
-    </div>
-  </div>
-  <div class="footer">
-    <span>3 / 6</span>
-    <span>One command: karya run-all --repo .cache/click --slug pallets/click --out output</span>
-  </div>
-</section>
-
-<!-- Slide 4: 5 Distinct Tasks -->
-<section class="slide">
-  <div class="topbar">
-    <span class="tag">03 · Meaningful Task Variation (20%)</span>
-    <span>karya · Team Vimarsha</span>
-  </div>
-  <div>
-    <h2>5 Substantively Distinct Feature Tasks on pallets/click</h2>
+    <h2>5 Substantively Distinct Feature Tasks &amp; Validation Matrix</h2>
     <table>
       <thead>
         <tr>
           <th>Task ID</th>
           <th>Click Subsystem</th>
-          <th>New Feature Specification (Non-Bugfix)</th>
+          <th>Feature Scope (Non-Bugfix)</th>
+          <th>nop</th>
+          <th>oracle</th>
+          <th>mutant</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <td><code>click-env-prefix-cascade</code></td>
-          <td>Context &amp; Envvar Resolution</td>
-          <td>Ordered <code>envvar_fallback_prefixes</code> cascade + custom <code>auto_envvar_separator</code> with parent inheritance.</td>
+          <td>Context &amp; Envvar</td>
+          <td>Ordered <code>envvar_fallback_prefixes</code> + custom <code>auto_envvar_separator</code></td>
+          <td class="num">0.00</td>
+          <td class="num ok">1.00</td>
+          <td class="num">0.60</td>
         </tr>
         <tr>
           <td><code>click-group-command-aliases</code></td>
-          <td>Group Routing &amp; Help</td>
-          <td>First-class <code>aliases</code> on <code>Command</code>/<code>Group.add_command</code>, collision checks, and <code>--help</code> formatting.</td>
+          <td>Group Routing</td>
+          <td>First-class <code>aliases</code>, collision checks &amp; <code>--help</code> formatting</td>
+          <td class="num">0.00</td>
+          <td class="num ok">1.00</td>
+          <td class="num">0.75</td>
         </tr>
         <tr>
           <td><code>click-option-mutually-exclusive</code></td>
-          <td>Option Constraint Validation</td>
-          <td>Declarative <code>mutually_exclusive_with</code> checked via <code>ParameterSource</code> (ignoring defaults) + help annotation.</td>
+          <td>Option Validation</td>
+          <td><code>mutually_exclusive_with</code> via <code>ParameterSource</code> (ignores defaults)</td>
+          <td class="num">0.00</td>
+          <td class="num ok">1.00</td>
+          <td class="num">0.75</td>
         </tr>
         <tr>
           <td><code>click-json-help-formatter</code></td>
-          <td>Help Schema Introspection</td>
-          <td>Recursive <code>Command.get_help_dict()</code> &amp; <code>Context.get_help_json()</code> with JSON-safe callable/Path handling.</td>
+          <td>Help Introspection</td>
+          <td>Recursive <code>Command.get_help_dict()</code> &amp; <code>Context.get_help_json()</code></td>
+          <td class="num">0.00</td>
+          <td class="num ok">1.00</td>
+          <td class="num">0.50</td>
         </tr>
         <tr>
           <td><code>click-result-structured-metrics</code></td>
-          <td>Testing &amp; Observability</td>
-          <td><code>CliRunner.invoke</code> wall-clock <code>duration_ms</code>, <code>env_used</code>, <code>Result.json()</code>, and fluent <code>assert_success()</code>.</td>
+          <td>Testing Telemetry</td>
+          <td><code>duration_ms</code>, <code>env_used</code>, <code>Result.json()</code> &amp; <code>assert_success()</code></td>
+          <td class="num">0.00</td>
+          <td class="num ok">1.00</td>
+          <td class="num">0.67</td>
         </tr>
       </tbody>
     </table>
   </div>
   <div class="footer">
-    <span>4 / 6</span>
-    <span>Zero rewording/renaming — 5 independent subsystems &amp; behaviors</span>
+    <span>Each task targets an independent Click subsystem with zero rewording/renaming</span>
+    <span>Team Vimarsha</span>
   </div>
 </section>
 
-<!-- Slide 5: Validation Evidence -->
+<!-- Slide 5: Process Flow Diagram (Template Slide 5) -->
 <section class="slide">
   <div class="topbar">
-    <span class="tag">04 · Accuracy &amp; Validation Evidence (25%)</span>
-    <span>karya · Team Vimarsha</span>
+    <span class="tag">Process Flow Diagram</span>
+    <span>Team Vimarsha · Slide 5 / 9</span>
   </div>
   <div>
-    <h2>Verified Validation Matrix &amp; Mutation-Kill Results</h2>
-    <table>
-      <thead>
-        <tr>
-          <th>Task ID</th>
-          <th><code>nop</code> Reward</th>
-          <th><code>oracle</code> Reward</th>
-          <th>Mutant Reward</th>
-          <th>Mutation Defect Caught</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><code>click-env-prefix-cascade</code></td>
-          <td class="num">0.00</td>
-          <td class="num ok">1.00</td>
-          <td class="num">0.60 (Killed)</td>
-          <td>Checks only first prefix instead of cascading fallbacks.</td>
-        </tr>
-        <tr>
-          <td><code>click-group-command-aliases</code></td>
-          <td class="num">0.00</td>
-          <td class="num ok">1.00</td>
-          <td class="num">0.75 (Killed)</td>
-          <td>Skips duplicate-alias collision check.</td>
-        </tr>
-        <tr>
-          <td><code>click-option-mutually-exclusive</code></td>
-          <td class="num">0.00</td>
-          <td class="num ok">1.00</td>
-          <td class="num">0.75 (Killed)</td>
-          <td>Treats <code>ParameterSource.DEFAULT</code> as active input.</td>
-        </tr>
-        <tr>
-          <td><code>click-json-help-formatter</code></td>
-          <td class="num">0.00</td>
-          <td class="num ok">1.00</td>
-          <td class="num">0.50 (Killed)</td>
-          <td>Returns shallow stubs instead of recursing subcommands.</td>
-        </tr>
-        <tr>
-          <td><code>click-result-structured-metrics</code></td>
-          <td class="num">0.00</td>
-          <td class="num ok">1.00</td>
-          <td class="num">0.67 (Killed)</td>
-          <td>Disables exit-code/exception check in <code>assert_success()</code>.</td>
-        </tr>
-      </tbody>
-    </table>
+    <h2>End-to-End Task Generation &amp; Validation Flow</h2>
+    <div class="card" style="padding:28px;">
+      <svg viewBox="0 0 1100 280" width="100%" height="260" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e" />
+          </marker>
+        </defs>
+        <rect x="10" y="75" width="175" height="110" rx="10" fill="#efece4" stroke="#1c1917" stroke-width="2"/>
+        <text x="97" y="118" text-anchor="middle" font-weight="700" font-size="15" fill="#1c1917">1. Pinned Repo</text>
+        <text x="97" y="142" text-anchor="middle" font-size="13" fill="#57534e">pallets/click 8.1.8</text>
+        <text x="97" y="162" text-anchor="middle" font-size="12" fill="#57534e">SHA 934813e4</text>
+
+        <line x1="185" y1="130" x2="230" y2="130" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+        <rect x="235" y="75" width="180" height="110" rx="10" fill="#e6f4f1" stroke="#0f766e" stroke-width="2"/>
+        <text x="325" y="118" text-anchor="middle" font-weight="700" font-size="15" fill="#1c1917">2. AST Analyzer</text>
+        <text x="325" y="142" text-anchor="middle" font-size="13" fill="#57534e">Verify classes, methods</text>
+        <text x="325" y="162" text-anchor="middle" font-size="12" fill="#57534e">&amp; regression suites</text>
+
+        <line x1="415" y1="130" x2="460" y2="130" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+        <rect x="465" y="75" width="185" height="110" rx="10" fill="#e6f4f1" stroke="#0f766e" stroke-width="2"/>
+        <text x="557" y="118" text-anchor="middle" font-weight="700" font-size="15" fill="#1c1917">3. Harbor Emitter</text>
+        <text x="557" y="142" text-anchor="middle" font-size="13" fill="#57534e">task.toml, solve.sh,</text>
+        <text x="557" y="162" text-anchor="middle" font-size="12" fill="#57534e">Dockerfile, test.sh</text>
+
+        <line x1="650" y1="130" x2="695" y2="130" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+        <rect x="700" y="40" width="185" height="180" rx="10" fill="#fff" stroke="#b45309" stroke-width="2"/>
+        <text x="792" y="75" text-anchor="middle" font-weight="700" font-size="15" fill="#b45309">4. 3-Pass Gate</text>
+        <text x="792" y="108" text-anchor="middle" font-size="13" fill="#1c1917">nop = 0.00</text>
+        <text x="792" y="138" text-anchor="middle" font-size="13" fill="#15803d" font-weight="700">oracle = 1.00</text>
+        <text x="792" y="168" text-anchor="middle" font-size="13" fill="#1c1917">mutant &lt; 1.00</text>
+        <text x="792" y="198" text-anchor="middle" font-size="12" fill="#57534e">(isolated worktrees)</text>
+
+        <line x1="885" y1="130" x2="925" y2="130" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+        <rect x="930" y="75" width="160" height="110" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+        <text x="1010" y="118" text-anchor="middle" font-weight="700" font-size="15" fill="#15803d">5. Docker CI</text>
+        <text x="1010" y="142" text-anchor="middle" font-size="13" fill="#1c1917">harbor==0.25.*</text>
+        <text x="1010" y="162" text-anchor="middle" font-size="12" fill="#57534e">reward.txt verified</text>
+      </svg>
+    </div>
   </div>
   <div class="footer">
-    <span>5 / 6</span>
-    <span>Full logs: output/validation_report.json &amp; output/report.html</span>
+    <span>Single CLI entry point: karya run-all --repo .cache/click --slug pallets/click --out output</span>
+    <span>Team Vimarsha</span>
   </div>
 </section>
 
-<!-- Slide 6: Engineering & Roadmap -->
+<!-- Slide 6: Wireframes / Mock Diagrams & Sample Output (Template Slide 6) -->
 <section class="slide">
   <div class="topbar">
-    <span class="tag">05 · Engineering Judgment &amp; Roadmap (30%)</span>
-    <span>karya · Team Vimarsha</span>
+    <span class="tag">Wireframes &amp; Sample Outputs</span>
+    <span>Team Vimarsha · Slide 6 / 9</span>
   </div>
   <div>
-    <h2>Key Engineering Decisions &amp; Next Steps</h2>
+    <h2>CLI Workflow &amp; Generated Harbor Package Output</h2>
+    <div class="cols-2">
+      <pre class="term">$ karya run-all --repo .cache/click --slug pallets/click --out output
+
+[PASS] click-env-prefix-cascade:       nop=0.00 oracle=1.00 mutant=0.60
+[PASS] click-group-command-aliases:    nop=0.00 oracle=1.00 mutant=0.75
+[PASS] click-option-mutually-exclusive: nop=0.00 oracle=1.00 mutant=0.75
+[PASS] click-json-help-formatter:      nop=0.00 oracle=1.00 mutant=0.50
+[PASS] click-result-structured-metrics: nop=0.00 oracle=1.00 mutant=0.67</pre>
+      <pre class="term">output/click-group-command-aliases/
+├── task.toml                  # base_commit + resource limits
+├── instruction.md             # Zero-leakage feature spec
+├── environment/
+│   └── Dockerfile             # python:3.11-slim + click@8.1.8
+├── solution/
+│   └── solve.sh               # Unified git diff reference patch
+└── tests/
+    ├── test.sh                # Writes /logs/verifier/reward.txt
+    ├── fail_to_pass.json
+    ├── pass_to_pass.json
+    └── test_feature_aliases.py</pre>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Includes static HTML Task &amp; Validation Explorer at output/report.html</span>
+    <span>Team Vimarsha</span>
+  </div>
+</section>
+
+<!-- Slide 7: Architecture Diagram (Template Slide 7) -->
+<section class="slide">
+  <div class="topbar">
+    <span class="tag">Architecture Diagram</span>
+    <span>Team Vimarsha · Slide 7 / 9</span>
+  </div>
+  <div>
+    <h2>Modular Architecture of karya</h2>
     <div class="cols-2">
       <div class="card">
-        <h3>Engineering Rigor</h3>
+        <h3>Core Python Modules (<code>src/karya/</code>)</h3>
         <ul>
-          <li><strong>Pinned <code>pytest&gt;=8.0,&lt;9.0</code>:</strong> Resolved <code>PytestRemovedIn10Warning</code> on Click 8.1.8's strict warning filter.</li>
-          <li><strong>Unix LF Enforcement:</strong> All Dockerfiles, patches, and shell scripts are emitted with <code>\n</code> to prevent Windows CRLF failures.</li>
-          <li><strong>SWE-bench Reward Contract:</strong> <code>test.sh</code> forces <code>0.0</code> on any regression failure and computes fractional JUnit XML feature scores.</li>
+          <li><code>analyzer.py</code> — Parses target ASTs, extracts classes/methods, locks 40-char SHA.</li>
+          <li><code>blueprints.py</code> — Defines feature specs, exact edit ops, test suites &amp; mutants.</li>
+          <li><code>harbor_emitter.py</code> — Generates LF-safe Harbor v0.25.x task directories.</li>
+          <li><code>validator.py</code> — Runs <code>nop</code>, <code>oracle</code> &amp; mutant tests in isolated git worktrees.</li>
+          <li><code>ui_report.py</code> &amp; <code>cli.py</code> — Produces HTML/JSON reports &amp; CLI.</li>
         </ul>
       </div>
       <div class="card">
-        <h3>Post-Hackathon Product Roadmap</h3>
+        <h3>Harbor v0.25.x Grading Contract</h3>
         <ul>
-          <li><strong>Multi-Repo Expansion:</strong> Add TypeScript AST adapter for <code>colinhacks/zod</code> and C++ Clang AST adapter for <code>jsoncpp</code>.</li>
-          <li><strong>LLM + AST Hybrid Mode:</strong> Use AST call-graphs to seed frontier LLMs for open-ended task ideation gated by the same 3-pass validator.</li>
-          <li><strong>Hosted Eval Packs:</strong> License verified, Harbor-ready domain suites to AI engineering teams.</li>
+          <li><code>environment/Dockerfile</code> pins <code>pallets/click@934813e4</code> and <code>pytest&gt;=8.0,&lt;9.0</code>.</li>
+          <li><code>tests/test.sh</code> runs <code>pass_to_pass</code> regression tests first (forces <code>0.0</code> on any failure).</li>
+          <li>Then runs <code>fail_to_pass</code> feature tests via JUnit XML and writes fractional reward to <code>/logs/verifier/reward.txt</code>.</li>
+          <li><code>.github/workflows/harbor-verify.yml</code> runs real Docker <code>harbor run</code> in CI.</li>
         </ul>
       </div>
     </div>
   </div>
   <div class="footer">
-    <span>6 / 6</span>
+    <span>Clean separation of concerns — extensible to zod (TS) &amp; jsoncpp (C++)</span>
+    <span>Team Vimarsha</span>
+  </div>
+</section>
+
+<!-- Slide 8: Technologies & Estimated Cost (Template Slide 8) -->
+<section class="slide">
+  <div class="topbar">
+    <span class="tag">Technologies &amp; Implementation Cost</span>
+    <span>Team Vimarsha · Slide 8 / 9</span>
+  </div>
+  <div>
+    <h2>Technology Stack &amp; Zero-Cost Execution</h2>
+    <div class="cols-2">
+      <div class="card">
+        <h3>Technologies Used</h3>
+        <ul>
+          <li><strong>Core Language:</strong> Python 3.12+ (standard library <code>ast</code>, <code>subprocess</code>, <code>xml.etree</code>)</li>
+          <li><strong>Benchmark Interface:</strong> Harbor Framework <code>v0.25.x</code> + Docker</li>
+          <li><strong>Target Repository:</strong> <code>pallets/click</code> v8.1.8 + <code>pytest&gt;=8.0,&lt;9.0</code></li>
+          <li><strong>Isolation &amp; CI:</strong> Git Worktrees + GitHub Actions (<code>ubuntu-latest</code>)</li>
+          <li><strong>Reporting:</strong> JSON validation ledger + static HTML explorer</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Estimated Implementation Cost</h3>
+        <div class="kpi" style="color:#15803d;">$0 / ₹0</div>
+        <p>100% open-source tooling and free-tier GitHub Actions CI. Zero mandatory paid API dependencies — optional LLM enrichment hooks can be layered without breaking deterministic validation.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Repeatable on any machine with Python + Git + Docker</span>
+    <span>Team Vimarsha</span>
+  </div>
+</section>
+
+<!-- Slide 9: Hackathon Requirements & Verification Evidence (Template Slide 9) -->
+<section class="slide">
+  <div class="topbar">
+    <span class="tag">Deliverables &amp; Verification Evidence</span>
+    <span>Team Vimarsha · Slide 9 / 9</span>
+  </div>
+  <div>
+    <h2>All Hackathon Deliverables Verified</h2>
+    <div class="cols-2">
+      <div class="card">
+        <h3>Submitted Artifacts</h3>
+        <ul>
+          <li><strong>Runnable Source Code:</strong> <code>https://github.com/Pushkar0997/karya</code></li>
+          <li><strong>Sample Outputs:</strong> 5 complete Harbor v0.25.x task directories in <code>output/</code></li>
+          <li><strong>Validation Evidence:</strong> <code>output/validation_report.json</code> &amp; <code>output/report.html</code></li>
+          <li><strong>Technical Docs:</strong> <code>README.md</code>, <code>BRIEF.md</code>, <code>CONTRACT.md</code></li>
+        </ul>
+      </div>
+      <div class="card" style="border-left: 6px solid #15803d;">
+        <h3 style="color:#15803d;">Cloud Docker CI Evidence</h3>
+        <p><strong>GitHub Actions Run #47653437189:</strong> <code>conclusion: success</code></p>
+        <p>Executed <code>harbor run -p ... -a nop</code> and <code>harbor run -p ... -a oracle</code> across all 5 packages inside Linux Docker containers.</p>
+        <p><strong>Demo Video:</strong> <code>karya_demo.mp4</code> (Google Drive)</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
     <span>Thank you · Team Vimarsha (Pushkar Kumar)</span>
+    <span>Innodata AI Hackathon 2026</span>
   </div>
 </section>
 
